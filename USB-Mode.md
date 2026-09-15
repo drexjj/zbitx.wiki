@@ -48,8 +48,8 @@ Set your logging or digital‑mode software up like this:
 - **COM port:** choose the virtual COM port that appeared when you connected the radio. (The port number varies by computer; pick the one that showed up when you plugged in.)
 
 **Audio (for digital modes and voice)**
-- **Input (from radio):** **USB Microphone**
-- **Output (to radio):** **Speaker SINK**
+- **Input (from radio):** **Microphone (Source/Sink)**
+- **Output (to radio):** **Speaker (Source/Sink)**
 
 With those settings, programs like WSJT‑X, JS8Call, and FlDigi — and most loggers — will control the radio and pass audio correctly.
 
@@ -100,7 +100,7 @@ Behind the scenes, the front‑panel button asks the Pi to run its USB‑mode he
 | Button doesn't change mode | Make sure your Pi software and panel firmware are current — USB‑mode control is a newer feature. See [Upgrading](Upgrading-the-Software). |
 | External software can't see the radio | Confirm the button reads **CAT**, check your USB cable, reboot after switching, and point your software at the correct port as a hamlib device. |
 | Software connects but won't control the rig | Check the CAT settings: radio model **Icom IC‑746**, **CI‑V address 56**, and the correct virtual **COM port**. |
-| No audio to/from digital software | Set the audio devices: input **USB Microphone**, output **Speaker SINK**. |
+| No audio to/from digital software | Set the audio devices: input **Microphone (Source/Sink)**, output **Speaker (Source/Sink)**. |
 | Keyboard/mouse not working | Confirm the button reads **MOUSE**, and reboot if you just switched from CAT. |
 | Radio resets, overheats, or acts unstable on CAT | You may be **backfeeding power** through the CAT cable — use a **data‑only cable or USB power blocker** (see the warning above). |
 
