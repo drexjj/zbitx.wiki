@@ -22,6 +22,9 @@
 - [USB Mode](USB-Mode)
 - [VNC & Remote Desktop](VNC-and-Remote-Desktop)
 
+**Miscellaneous**
+- [PA Hardware Calibration](PA-hardware-Calibration)
+
 **Reference**
 - [Troubleshooting](Troubleshooting)
 - [Glossary](Glossary)
