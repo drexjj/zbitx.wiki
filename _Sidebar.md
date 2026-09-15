@@ -23,5 +23,4 @@
 
 **Reference**
 - [Troubleshooting](Troubleshooting)
-- [Release Notes](Release-Notes)
 - [Glossary](Glossary)
