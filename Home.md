@@ -1,4 +1,47 @@
-Welcome to the zbitx wiki.
+# zBitx Custom Software — Operator Manual
 
+Welcome to the operator manual for the **zBitx** custom software and matching front‑panel firmware. This wiki is written for people who *operate* the radio — getting it installed, learning the front panel and web interface, running FT8/CW/digital modes, and using the WiFi, USB‑mode, and VNC features.
 
-This software fork provides some enhancements to the original software and OS provided by HF Signals.
+The zBitx is a **5‑watt QRP HF transceiver** covering the **80‑ through 10‑meter** bands. It is driven by a Raspberry Pi Zero 2 W running a custom application, with a Raspberry Pi Pico (RP2040) driving the front‑panel touchscreen.
+
+> **Two pieces of software, two versions.** The radio needs two things kept in sync: the **Pi application** (runs on the Raspberry Pi) and the **front‑panel firmware** (a `.uf2` file flashed to the Pico). Each release of the Pi software lists the minimum front‑panel firmware it needs. Always check the [Release Notes](Release-Notes) when upgrading.
+
+---
+
+## Start here
+
+| If you want to… | Go to |
+|---|---|
+| Understand what the radio is and how the parts fit together | [Overview & Architecture](Overview-and-Architecture) |
+| Put the software on a fresh SD card | [Installation & Flashing](Installation-and-Flashing) |
+| Update to a newer version | [Upgrading the Software](Upgrading-the-Software) |
+| Learn the touchscreen and knob | [Front Panel Operation](Front-Panel-Operation) |
+| Set your callsign, grid, and passkey | [Front Panel — Setup Menu](Front-Panel-Setup-Menu) |
+| Operate FT8 | [FT8 Operation](FT8-Operation) |
+| Operate CW | [CW Operation](CW-Operation) |
+| Operate SSB / voice and other digital modes | [Voice & Digital Modes](Voice-and-Digital-Modes) |
+| Connect the radio to WiFi | [WiFi Setup](WiFi-Setup) |
+| Switch the USB port between CAT and keyboard/mouse | [USB Mode](USB-Mode) |
+| Open the Pi desktop in your browser | [VNC & Remote Desktop](VNC-and-Remote-Desktop) |
+| Fix a problem | [Troubleshooting](Troubleshooting) |
+| Look up a term | [Glossary](Glossary) |
+
+---
+
+## Quick facts
+
+- **Power:** 5 W maximum (QRP)
+- **Bands:** 80, 60, 40, 30, 20, 17, 15, 12, 10 meters
+- **Modes:** USB, LSB, CW, CWR, FT8/digital, and more
+- **Control surfaces:** front‑panel 3.5″ touchscreen + encoder knob, a web interface (phone/tablet/laptop), and the Pi's own desktop (via screen or VNC)
+- **CAT control:** built‑in hamlib‑compatible server for logging and digital‑mode software
+
+---
+
+## A word on safety and RF
+
+This is a real transmitter. Always have a proper antenna or dummy load connected before you transmit, keep an eye on your SWR, and never disconnect power mid‑transmission. The shutdown screen on the front panel will remind you to wait for the green LED to go out before pulling power — please do.
+
+---
+
+*This manual documents the community "drexjj" build of the zBitx software. It is maintained by the operators who use it. If you find something inaccurate or out of date, corrections are welcome.*
