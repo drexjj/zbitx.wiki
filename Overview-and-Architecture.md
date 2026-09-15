@@ -11,10 +11,10 @@ The zBitx is a software‑defined QRP transceiver. Three "brains" cooperate:
 3. **The Raspberry Pi Pico (RP2040)** — the **front‑panel controller**. It drives the 3.5″ ILI9488 touchscreen, reads the encoder knob and buttons, and shows meters, the spectrum/waterfall, and menus.
 
 ```
-        ┌──────────────────────────┐
-        │   RF board (5 W QRP)      │
-        │  RX / TX / filters / codec│
-        └────────────┬─────────────┘
+        ┌────────────────────────────┐
+        │   RF board (5 W QRP)       │
+        │  RX / TX / filters / codec │
+        └────────────┬───────────────┘
                      │ audio + control (GPIO / I2C)
         ┌────────────┴─────────────┐        ┌───────────────────────┐
         │  Raspberry Pi Zero 2 W   │  I2C   │  Pi Pico (RP2040)     │
@@ -23,10 +23,10 @@ The zBitx is a software‑defined QRP transceiver. Three "brains" cooperate:
         │  web server              │        │  Meters · waterfall   │
         └────────────┬─────────────┘        └───────────────────────┘
                      │ WiFi / USB / network
-        ┌────────────┴─────────────┐
-        │  Your phone / tablet / PC │
-        │  Web interface · VNC · CAT│
-        └───────────────────────────┘
+        ┌────────────┴───────────────┐
+        │  Your phone / tablet / PC  │
+        │  Web interface · VNC · CAT │
+        └────────────────────────────┘
 ```
 
 ## The two software components
