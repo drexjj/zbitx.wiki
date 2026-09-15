@@ -3,6 +3,7 @@
 **Getting Started**
 - [Home](Home)
 - [Overview & Architecture](Overview-and-Architecture)
+- [Configuration Files](Saving-Your-Configuration-Files)
 - [Installation & Flashing](Installation-and-Flashing)
 - [Upgrading the Software](Upgrading-the-Software)
 
