@@ -13,6 +13,7 @@ The zBitx is a **5‑watt QRP HF transceiver** covering the **80‑ through 10�
 | If you want to… | Go to |
 |---|---|
 | Understand what the radio is and how the parts fit together | [Overview & Architecture](Overview-and-Architecture) |
+| Save your configuration files | [Save your config files](Saving-Your-Configuration-Files) |
 | Put the software on a fresh SD card | [Installation & Flashing](Installation-and-Flashing) |
 | Update to a newer version | [Upgrading the Software](Upgrading-the-Software) |
 | Learn the touchscreen and knob | [Front Panel Operation](Front-Panel-Operation) |
