@@ -25,6 +25,7 @@ The zBitx is a **5‑watt QRP HF transceiver** covering the **80‑ through 10�
 | Switch the USB port between CAT and keyboard/mouse | [USB Mode](USB-Mode) |
 | Open the Pi desktop in your browser | [VNC & Remote Desktop](VNC-and-Remote-Desktop) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
+| Calibrate the PA Amplifier | [PA Hardware Calibration](PA-hardware-Calibration) |
 | Look up a term | [Glossary](Glossary) |
 
 ---
