@@ -5,7 +5,7 @@ Keeping the radio current means updating **both** components when needed:
 - the **Pi application** (rebuilt from the repository), and
 - the **front‑panel firmware** (a new `.uf2`), *if* the new Pi release requires a newer panel version.
 
-Always read the [Release Notes](Release-Notes) for the version you're moving to. Each entry tells you the **minimum front‑panel firmware** required — that's the single most important thing to check.
+Always read the project's release notes (`release_notes.md` in the repository) for the version you're moving to. Each entry tells you the **minimum front‑panel firmware** required — that's the single most important thing to check.
 
 ---
 

@@ -36,7 +36,7 @@ Because there are two computers, there are **two pieces of software**, and they 
 - **Pi application** — lives in the `zbitx` repository. This is what `make` builds and what runs on the Pi. Its version looks like `v5.09`.
 - **Front‑panel firmware** — lives in the `zbitxfrontpanel` repository as source, and is distributed as a compiled `.uf2` file. Its version looks like `5.11f`.
 
-Every Pi release states the **minimum front‑panel firmware** it requires. If the two are mismatched you can get odd behavior — missing menu items, blank fields, or features that don't respond. When in doubt, update both and check the [Release Notes](Release-Notes).
+Every Pi release states the **minimum front‑panel firmware** it requires. If the two are mismatched you can get odd behavior — missing menu items, blank fields, or features that don't respond. When in doubt, update both and check the project's release notes in the repository.
 
 > You can see both versions right on the radio: **Menu → SETUP** shows the *Panel version* and *Software version*.
 

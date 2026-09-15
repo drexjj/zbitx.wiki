@@ -2,7 +2,7 @@
 
 This page collects the most common problems and their fixes. Start with the symptom that matches yours.
 
-> **First move for almost anything:** confirm your **software versions match**. Many odd problems come from a Pi application and front‑panel firmware that are out of sync. Check both under **Menu → SETUP** and compare against the [Release Notes](Release-Notes). When in doubt, [update both](Upgrading-the-Software).
+> **First move for almost anything:** confirm your **software versions match**. Many odd problems come from a Pi application and front‑panel firmware that are out of sync. Check both under **Menu → SETUP** and compare against the project's release notes in the repository. When in doubt, [update both](Upgrading-the-Software).
 
 ---
 
@@ -99,7 +99,7 @@ See [VNC & Remote Desktop](VNC-and-Remote-Desktop).
 
 ## The radio behaves oddly after an update
 
-- Confirm the **panel firmware meets the minimum** the new Pi release requires ([Release Notes](Release-Notes)).
+- Confirm the **panel firmware meets the minimum** the new Pi release requires (see the repository's release notes).
 - If you only updated one of the two components, update the other.
 - Reboot cleanly and re‑check both versions under Menu → SETUP.
 
@@ -115,4 +115,4 @@ See [VNC & Remote Desktop](VNC-and-Remote-Desktop).
 
 ---
 
-**Related:** [Upgrading the Software »](Upgrading-the-Software) · [Release Notes »](Release-Notes)
+**Related:** [Upgrading the Software »](Upgrading-the-Software)

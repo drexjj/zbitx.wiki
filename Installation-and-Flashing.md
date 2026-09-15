@@ -108,7 +108,7 @@ After installing both parts, confirm they're compatible:
 3. Read the two version lines:
    - **Panel version** — the front‑panel firmware (e.g. `5.11f`)
    - **Software version** — the Pi application (e.g. `zbitx v5.09s`)
-4. Check the [Release Notes](Release-Notes): each Pi release lists the minimum panel firmware it needs.
+4. Check the project's release notes (`release_notes.md` in the repository): each Pi release lists the minimum panel firmware it needs.
 
 If the panel version is older than required, re‑flash the Pico with a newer `.uf2`.
 

@@ -4,7 +4,7 @@ Welcome to the operator manual for the **zBitx** custom software and matching fr
 
 The zBitx is a **5‑watt QRP HF transceiver** covering the **80‑ through 10‑meter** bands. It is driven by a Raspberry Pi Zero 2 W running a custom application, with a Raspberry Pi Pico (RP2040) driving the front‑panel touchscreen.
 
-> **Two pieces of software, two versions.** The radio needs two things kept in sync: the **Pi application** (runs on the Raspberry Pi) and the **front‑panel firmware** (a `.uf2` file flashed to the Pico). Each release of the Pi software lists the minimum front‑panel firmware it needs. Always check the [Release Notes](Release-Notes) when upgrading.
+> **Two pieces of software, two versions.** The radio needs two things kept in sync: the **Pi application** (runs on the Raspberry Pi) and the **front‑panel firmware** (a `.uf2` file flashed to the Pico). Each release of the Pi software lists the minimum front‑panel firmware it needs. Always check the project's release notes (in the repository) when upgrading.
 
 ---
 
