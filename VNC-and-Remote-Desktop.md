@@ -1,6 +1,6 @@
 # VNC & Remote Desktop
 
-The Raspberry Pi inside the zBitx has its own **graphical desktop**, where ham applications like WSJT‑X, JS8Call, and FlDigi are installed. You can open that desktop **inside your web browser** using the built‑in VNC feature — no extra software on your device.
+The Raspberry Pi inside the zBitx has its own **graphical desktop**, where ham applications like zBitx Toolbox and the zBitx are installed. You can open that desktop **inside your web browser** using the built‑in VNC feature — no extra software on your device.
 
 ---
 
@@ -8,19 +8,17 @@ The Raspberry Pi inside the zBitx has its own **graphical desktop**, where ham a
 
 In the [web interface](Voice-and-Digital-Modes), the **VNC** button launches the **Main Desktop** — the Pi's graphical environment — in a new browser window. From there you can run and interact with the desktop apps as if you had a monitor and mouse plugged into the Pi.
 
-> On earlier versions this button was labeled **"Apps"** and opened a separate page. It now launches the VNC desktop directly, which is quicker and simpler.
-
 ---
 
 ## Opening the desktop
 
 1. Make sure the radio is on your network ([WiFi Setup](WiFi-Setup)).
+2. Remember the IP address from the Wifi menu and use that if you are unable to connect to https://zbitx.local:8443
 2. Open the [web interface](Voice-and-Digital-Modes) in your browser and log in.
 3. Click the **VNC** button.
 4. The desktop starts up (this takes a few seconds while the virtual display comes up) and opens in a **new browser window**.
 5. Interact with the desktop — launch WSJT‑X, adjust settings, whatever you need.
 
-The button shows a **running indicator** when the desktop is active, so you can tell at a glance whether it's up.
 
 ---
 
