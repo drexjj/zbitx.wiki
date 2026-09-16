@@ -49,37 +49,9 @@ The compiled `.uf2` is published in the front‑panel repository's **`build`** f
 
 Flashing an RP2040 is a drag‑and‑drop operation — no special tools:
 
-1. **Enter bootloader mode.** With the Pico powered off, hold its **BOOTSEL** button while connecting it to a computer via USB (or while powering it up). It will appear as a **USB drive** named `RPI-RP2`.
+1. **Enter bootloader mode.** With the Pico powered off, depress the dial knob while connecting it to a computer via USB (or while powering it up). It will appear as a **USB drive** named `RPI-RP2`.
 2. **Copy the file.** Drag the `.uf2` file onto that drive.
 3. The Pico reboots automatically and starts running the new firmware. The drive disappears — that's normal and means it worked.
-
-> The exact button/connector location depends on how your zBitx exposes the Pico. Consult your hardware documentation if you're unsure how to reach BOOTSEL.
-
-### Build the UF2 yourself (optional)
-
-If you want to compile the firmware, the front‑panel repository documents the full process using `arduino-cli`:
-
-```console
-# Install arduino-cli
-curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | sh
-sudo mv bin/arduino-cli /usr/local/bin/
-
-# Add the RP2040 board support
-arduino-cli config init
-arduino-cli config add board_manager.additional_urls \
-  https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
-arduino-cli core update-index
-arduino-cli core install rp2040:rp2040
-
-# Install the display library
-arduino-cli lib install "TFT_eSPI"
-arduino-cli lib install "Adafruit GFX Library"
-
-# Clone and build
-git clone https://github.com/drexjj/zbitxfrontpanel
-```
-
-Follow the repository's `README` and `build.sh` for the compile and export‑to‑UF2 steps.
 
 ---
 
@@ -91,7 +63,7 @@ After installing both parts, confirm they're compatible:
 2. On the front panel, open **Menu → SETUP**.
 3. Read the two version lines:
    - **Panel version** — the front‑panel firmware (e.g. `5.11f`)
-   - **Software version** — the Pi application (e.g. `zbitx v5.09s`)
+   - **Software version** — the Pi application (e.g. `zbitx v5.10s`)
 4. Check the project's release notes (`release_notes.md` in the repository): each Pi release lists the minimum panel firmware it needs.
 
 If the panel version is older than required, re‑flash the Pico with a newer `.uf2`.
