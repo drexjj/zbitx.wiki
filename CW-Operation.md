@@ -20,11 +20,11 @@ Open **Menu → CW_INPUT** and tap to cycle through the keyer types. Pick the on
 |---|---|
 | **STRAIGHT** | Use a straight (hand) key |
 | **IAMBIC** | Use paddles and prefer iambic **mode A** |
-| **IAMBICB** | Use paddles and prefer iambic **mode B** (a common default) |
+| **IAMBICB** | Use paddles and prefer iambic **mode B** |
 | **ULTIMAT** | Prefer an **ultimatic** keyer's behavior |
 | **BUG** | Want **semi‑automatic "bug"** emulation (auto dits, manual dahs) |
 
-**Not sure?** Straight‑key operators pick **STRAIGHT**. Paddle operators who don't have a strong preference usually start with **IAMBICB**.
+**Not sure?** Straight‑key operators pick **STRAIGHT**. Paddle operators who don't have a strong preference usually start with **IAMBICA**.
 
 > Iambic A vs B is about what happens when you release both paddles mid‑character. If your keyer "adds an extra element," try switching between A and B.
 
@@ -74,7 +74,7 @@ RIT can help if you want to fine‑tune your receive without moving your transmi
 
 CW benefits from a **narrow receive bandwidth** — it cuts out adjacent signals and noise, leaving just the tone you want.
 
-- Narrow the **BW / HIGH / LOW** filter on the main screen.
+- Narrow the **BW** filter on the main screen to 500 Hz or smaller.
 - Set **AGC** to **FAST** for CW — it responds quickly to the on/off nature of Morse.
 - Use the **NOTCH** (in OPTIONS) if a steady carrier is interfering.
 
