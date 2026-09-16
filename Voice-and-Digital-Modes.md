@@ -50,13 +50,7 @@ The web interface can use **your phone/tablet/laptop microphone** to transmit vo
 
 ## Running third‑party digital software
 
-For modes and features beyond what's built in, you can run standard ham software (WSJT‑X for FT8/FT4, JS8Call, FlDigi for RTTY/PSK/etc.). There are two ways to do this:
-
-### On the Pi itself (via VNC)
-
-The Pi has a full desktop where these apps are installed. Reach it with a screen and keyboard, or remotely through [VNC](VNC-and-Remote-Desktop). The web interface's **VNC button** launches the desktop view directly in your browser, and the apps panel can start/stop apps for you.
-
-Audio and CAT between the radio and these apps is handled internally on the Pi — the app "hears" the radio and can key it, without extra cabling.
+It is not recommended to install and run third-party applications on the Raspberry Pi 0 2W due to limited processing capability.
 
 ### On an external computer (via USB CAT)
 
@@ -79,8 +73,7 @@ The zBitx runs a built‑in **hamlib‑compatible CAT server**. Logging programs
 |---|---|
 | Casual FT8/CW without extra gear | Built‑in modes on the front panel |
 | A big screen and remote voice TX | The **web interface** |
-| WSJT‑X/JS8Call/FlDigi with no external PC | Apps on the Pi, viewed via **VNC** |
-| Your favorite logger/software on a laptop | **USB CAT mode** to an external computer |
+| Your favorite logger/software on a laptop like WSJT‑X/JS8Call/FlDigi/FreeDV | **USB CAT mode** to an external computer |
 
 ---
 
