@@ -9,7 +9,7 @@ The front panel is the 3.5″ touchscreen and the encoder knob on the radio itse
 The main screen shows everything you need for day‑to‑day operating:
 
 - **Frequency** — the large VFO readout. This is what you tune.
-- **Mode** — USB, LSB, CW, CWR, FT8, AM, DIGI, and more.
+- **Mode** — USB, LSB, CW, CWR, FT8, AM, and DIGI.
 - **VFO A / VFO B** — the two tuning memories, with a **SPLIT** and **RIT** option.
 - **Spectrum & waterfall** — a live view of the band, so you can see activity and click near a signal.
 - **S‑meter** (on receive) and **Watts / SWR meters** (on transmit).
@@ -70,7 +70,7 @@ Each mode is covered in its own page under **Operating Modes** in the sidebar.
 - **MED** — a good general‑purpose default
 - **FAST** — best for CW and fast‑changing signals
 
-**BW (bandwidth), HIGH, LOW** — the receive filter. Narrowing the bandwidth cuts out adjacent‑signal noise; widening it lets more audio through. HIGH and LOW set the top and bottom edges of the passband.
+**BW (bandwidth)** — the receive filter. Narrowing the bandwidth cuts out adjacent‑signal noise; widening it lets more audio through. BW control adjusts a range from 50 to 5000 Hz
 
 **Audio level** — your receive volume.
 
