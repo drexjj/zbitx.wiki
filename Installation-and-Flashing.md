@@ -35,22 +35,6 @@ A preconfigured Raspberry Pi image is provided in the project's **Releases** sec
 2. Write it to a 32 GB card using **Raspberry Pi Imager** or **Balena Etcher**.
 3. Insert the card into the Pi and power up.
 
-This is the recommended path for most operators — everything is set up for you.
-
-### Option B — Clone and build from source
-
-If you're starting from an existing Raspberry Pi OS install (the **32‑bit "Bookworm"** image), you can install the software directly:
-
-```console
-cd $HOME && git clone https://github.com/drexjj/zbitx && mv zbitx sbitx
-cd $HOME/sbitx
-make
-```
-
-The build produces the `zbitx` application in the `sbitx` folder. The first build also creates the logbook database if it doesn't exist.
-
-> This build targets the **32‑bit** Raspberry Pi OS. Make sure you're on the 32‑bit image, not 64‑bit.
-
 ---
 
 ## Part 2 — The front‑panel firmware (the `.uf2`)
