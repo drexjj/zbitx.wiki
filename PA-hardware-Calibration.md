@@ -45,19 +45,19 @@ Note: Make small adjustments in zBitx HW Calibrator and repeat steps 4 and 7 unt
       0.0046, to fine-tune output power.
 
 
-This chart shows typical output power per band
+This chart shows typical output power per band for a v2 transceiver
 
 | FREQUENCY | WATTS |
 |----------|----------|
-| 3535     | 6    |
-| 5330.5   | 5    |
+| 3535     | 4.9  |
+| 5330.5   | 4.1  |
 | 7035     | 5    |
-| 10135    | 5    |
-| 14035    | 4    |
-| 18068    | 4    |
-| 21035    | 3    |
-| 24895    | 3    |
-| 28035    | 3    |
+| 10135    | 4    |
+| 14035    | 5    |
+| 18068    | 4.2  |
+| 21035    | 2.9  |
+| 24895    | 3.8  |
+| 28035    | 3.5  |
 
 
 
