@@ -24,7 +24,7 @@ Tap **CW_INPUT** to cycle through the keyer modes, which determine how the radio
 | **ULTIMAT** | Ultimatic keyer |
 | **BUG** | Semi‑automatic "bug" emulation |
 
-Pick the one that matches your key and sending style. If you're not sure, most paddle users want **IAMBICB**; straight‑key users want **STRAIGHT**.
+Pick the one that matches your key and sending style. If you're not sure, most paddle users want **IAMBICA**; straight‑key users want **STRAIGHT**.
 
 ### CW_DELAY — break‑in delay
 
@@ -76,7 +76,7 @@ The **OPTIONS** menu holds the digital‑signal‑processing and advanced tuning
 
 - **Steady tone / carrier interference** → use the **NOTCH**.
 - **Background hiss on voice** → try **ANR** and/or **DSP**.
-- **Adjacent‑channel signal bleeding in** → narrow your **bandwidth (BW/HIGH/LOW)** on the main screen.
+- **Adjacent‑channel signal bleeding in** → narrow your **bandwidth (BW)** on the main screen.
 - **Everything too loud or too soft** → adjust **AGC** (SLOW for SSB, FAST for CW) before reaching for other controls.
 
 Start with the simplest control that addresses your problem, and only stack DSP features if you need to — over‑processing can make audio sound worse.
