@@ -21,7 +21,7 @@ scale=0.0042
 * zBitx transceiver
 * 50 Ohm Dummy Load capable of handling at least 10 watts
 * External wattmeter
-* External keyboard/mouse
+* Access to browser VNC or network VNC
 * zBitx HW Calibrator app available in the zBitx Toolbox
 
 
