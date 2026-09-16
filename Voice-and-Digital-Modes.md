@@ -30,8 +30,8 @@ The web interface is one of the zBitx's best features — it turns any phone, ta
 ### Getting connected
 
 1. Make sure the radio is [connected to WiFi](WiFi-Setup) (or on your wired network).
-2. Find the radio's address — it's shown on the front panel / Pi at startup, or check your router.
-3. Open a web browser on your device and go to the radio's address.
+2. Find the radio's address — it's shown on the front panel Wifi menu, or check your router.
+3. Open a web browser on your device and go to the radio's address or use https://zbitx.local:8443
 4. Log in with your **passkey** (set in [Setup](Front-Panel-Setup-Menu)).
 
 ### What the web interface gives you
