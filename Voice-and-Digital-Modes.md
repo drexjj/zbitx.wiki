@@ -62,7 +62,6 @@ You can also connect an **external PC** and run your software there, using the r
 
 The zBitx runs a built‑in **hamlib‑compatible CAT server**. Logging programs and digital‑mode software use CAT to read and set your frequency, mode, and PTT.
 
-- For software **on the Pi**, CAT is available locally.
 - For software on an **external computer**, put the **USB port in CAT mode** ([USB Mode](USB-Mode)) and point your program at it as a hamlib/rig‑control device.
 
 ---
