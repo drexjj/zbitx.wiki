@@ -40,6 +40,8 @@ CAT mode presents the zBitx to your computer as a **standard USB rig connection*
 - a **virtual COM port** (serial port) for rig control, and
 - a **USB audio interface** for sending and receiving audio.
 
+> Remember to set the mode to DIGI on the front panel.
+
 Set your logging or digital‑mode software up like this:
 
 **Rig / CAT control**
