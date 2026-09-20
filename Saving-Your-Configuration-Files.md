@@ -37,7 +37,7 @@ These files store critical settings and logs unique to your setup:
 ## **Backup Procedures**  
 
 ### **1. Using EZData (Recommended)**  
-The zBitx-Toolbox application, EZ Data, provides an easy way to back up essential files.  
+The zBitx-Toolbox application, EZ Data, provides an easy way to back up essential files.  Get it from https://github.com/drexjj/zbitx-toolbox
 
 #### **Steps:**  
 1. Power on the zBitx.  
