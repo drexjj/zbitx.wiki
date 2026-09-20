@@ -29,7 +29,7 @@ These files store critical settings and logs unique to your setup:
 
 ## **Backup Requirements**  
 - A USB storage drive (1GB or larger)  
-- USB mouse  
+- Micro USB to USB A adapter
 - zBitx radio
 
 ---
@@ -40,7 +40,10 @@ These files store critical settings and logs unique to your setup:
 For manual backups, you can use the file manager to copy files to your USB storage drive.  
 
 #### **Steps:**  
-1. coming soon
+1. Insert the UAB storage drive into the adapter and the insert it into the port labelled USB
+2. Open the VNC Window in a web browser from https://zbitx.local:8443
+3. Open zBitx Toolbox and find the EZ Data app
+4. Select the 
 
 ---
 
