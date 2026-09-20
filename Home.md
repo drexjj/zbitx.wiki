@@ -6,6 +6,8 @@ The zBitx is a **5‑watt QRP HF transceiver** covering the **80‑ through 10�
 
 > **Two pieces of software, two versions.** The radio needs two things kept in sync: the **Pi application** (runs on the Raspberry Pi) and the **front‑panel firmware** (a `.uf2` file flashed to the Pico). Each release of the Pi software lists the minimum front‑panel firmware it needs. Always check the project's release notes when upgrading.
 
+---
+
 If you have questions or need assistance, feel free to join our Discord community. We offer dedicated channels for both development discussions and general community support.
 Discord: [https://discord.gg/tCCjw5g5Pf](https://discord.gg/tCCjw5g5Pf)
 YouTube: [https://www.youtube.com/@radioelectronicshub](https://www.youtube.com/@radioelectronicshub)  
