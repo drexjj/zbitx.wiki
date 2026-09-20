@@ -25,15 +25,14 @@ This renames your current install to `sbitx_orig` so nothing is lost. You'll res
 
 ## Part 1 — The Pi software
 
-You have two options.
-
-### Option A — Flash the ready‑made SD‑card image (easiest)
+**Flash the ready‑made SD‑card image**
 
 A preconfigured Raspberry Pi image is provided in the project's **Releases** section. It targets a **32 GB SD card or USB drive** and comes with the zBitx software plus other useful ham tools already installed.
 
 1. Download the latest image from the project **Releases** page.
 2. Write it to a 32 GB card using **Raspberry Pi Imager** or **Balena Etcher**.
 3. Insert the card into the Pi and power up.
+4. Copy your hw_settings.ini file over from your backup using EZ Data.
 
 ---
 
