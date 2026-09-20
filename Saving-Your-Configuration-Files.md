@@ -29,8 +29,8 @@ These files store critical settings and logs unique to your setup:
 
 ## **Backup Requirements**  
 - A USB storage drive (1GB or larger)  
-- Micro USB to USB A adapter
-- zBitx radio
+- Micro USB to USB OTG adapter https://a.co/d/0evBM0Le
+- zBitx transceiver
 
 ---
 
