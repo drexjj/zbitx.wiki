@@ -36,14 +36,27 @@ These files store critical settings and logs unique to your setup:
 
 ## **Backup Procedures**  
 
-### **Manual Backup**  
+### **1. Using EZData (Recommended)**  
+The zBitx-Toolbox application, EZ Data, provides an easy way to back up essential files.  
+
+#### **Steps:**  
+1. Power on the zBitx.  
+2. Insert the USB storage drive into the micro-USB adapter and then insert it into the port labelled USB
+3. Open the VNC Window in a web browser from https://zbitx.local:8443
+4. Open **zBitx-Toolbox**, then launch **EZ Data**.  
+5. Click **Refresh** and select your USB drive.  
+6. Press **"Backup Files To The Selected USB Drive"** and wait for a completion message.  
+
+### **2. Manual Backup (Alternative Method)**  
 For manual backups, you can use the file manager to copy files to your USB storage drive.  
 
 #### **Steps:**  
-1. Insert the UAB storage drive into the adapter and the insert it into the port labelled USB
-2. Open the VNC Window in a web browser from https://zbitx.local:8443
-3. Open zBitx Toolbox and find the EZ Data app
-4. Select the 
+1. Power on the zBitx.  
+2. Insert the USB storage drive into the micro-USB adapter and then insert it into the port labelled USB  
+3. Open **File Manager** and navigate to the directories listed above.  
+4. Open another **File Manager** window and go to **/media/pi/"USB drive name"**.  
+5. Right-click the necessary files in the zBitx directories, select **Copy**, then **Paste** them into the USB drive folder. 
+
 
 ---
 
