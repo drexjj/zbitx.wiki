@@ -5,6 +5,7 @@
 - [Overview & Architecture](Overview-and-Architecture)
 - [Configuration Files](Saving-Your-Configuration-Files)
 - [Installation & Flashing](Installation-and-Flashing)
+- [Flashing the SD Card](Flashing-the-zBitx-image-To-Your-SD-Card)
 - [Upgrading the Software](Upgrading-the-Software)
 
 **Using the Radio**
