@@ -7,6 +7,9 @@ This page covers getting the software onto a fresh radio. There are two parts:
 
 > **Already running the software and just want a newer version?** See [Upgrading the Software](Upgrading-the-Software) instead — it's simpler.
 
+Please refer to these detailed instructions as needed. Flashing-the-zBitx-image-To-Your-SD-Card
+
+
 ---
 
 ## Before you begin — back up your data!
