@@ -30,6 +30,8 @@ cd $HOME/sbitx
 ./update
 ```
 You can also use the Update Manager app inside the zBitx Toolbox.
+![toolboximg](ztoolbox.png)
+![updatemgrimg](zupdatemgr.png)
 
 
 Under the hood this:
