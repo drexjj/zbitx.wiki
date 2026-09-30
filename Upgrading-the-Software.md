@@ -29,6 +29,8 @@ The install ships with an **`update`** helper script that pulls the latest code 
 cd $HOME/sbitx
 ./update
 ```
+You can also use the Update Manager app inside the zBitx Toolbox.
+
 
 Under the hood this:
 
