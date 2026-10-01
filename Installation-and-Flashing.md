@@ -45,7 +45,7 @@ The touchscreen is run by the Pi Pico, which needs its own firmware. You can eit
 
 ### Download the prebuilt UF2 (easiest)
 
-The compiled `.uf2` is published in the front‑panel repository's **`build`** folder and in its **Releases**. Download the version that matches (or exceeds) what your Pi software requires.
+The compiled `.uf2` is published in the front‑panel repository's **`build`** folder here https://github.com/drexjj/zbitxfrontpanel/tree/main/build . Download the version that matches (or exceeds) what your Pi software requires.
 
 ### Flash the UF2 to the Pico
 
