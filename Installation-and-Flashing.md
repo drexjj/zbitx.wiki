@@ -64,8 +64,8 @@ After installing both parts, confirm they're compatible:
 1. Power up the radio.
 2. On the front panel, open **Menu → SETUP**.
 3. Read the two version lines:
-   - **Panel version** — the front‑panel firmware (e.g. `5.11f`)
-   - **Software version** — the Pi application (e.g. `zbitx v5.10s`)
+   - **Panel version** — the front‑panel firmware (e.g. `5.14f`)
+   - **Software version** — the Pi application (e.g. `zbitx v5.11s`)
 4. Check the project's release notes (`release_notes.md` in the repository): each Pi release lists the minimum panel firmware it needs.
 
 If the panel version is older than required, re‑flash the Pico with a newer `.uf2`.
