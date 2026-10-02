@@ -96,6 +96,7 @@ C33's second pad is now unused. Connect it to the **nearest pad of R41** with a 
 3. Clip the display header leads so they cannot touch the shield.
 
 ![Shield soldered in place](zsoldershield.png)
+![Display Leads](zdisplayleads.png)
 
 ### Step 7: Inspect
 
