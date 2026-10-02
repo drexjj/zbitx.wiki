@@ -40,6 +40,7 @@ Shielding means placing a grounded conductive barrier around a noise source or a
 
 - Fine-tip soldering iron
 - Tweezers and magnification
+- Snips or Wire Cutters
 - Short lengths of thin wire for jumpers
 - Copper tape or thin copper/brass sheet
 - Kapton tape for insulation
