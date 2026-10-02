@@ -86,7 +86,19 @@ Shielding involves adding conductive barriers (typically grounded metal) around 
 
 ---
 
-### 4. Add the “Dog House” Shield
+### 4. Grounding the Abandoned Trace at C33
+
+- Take a short piece of wire or use a solder bridge 
+- Connect the **open pad of C33 and R41 (closest to the C33 pad) together creating a bridge**
+
+**Important:**
+- Keep this connection **as short as possible**
+- The pad that is no longer used by C33 and is now grounded to the closest side of R41.
+- This provides an additional 1 to 2 DB spur reduction
+
+---
+
+### 5. Add the “Dog House” Shield
 
 - Fabricate a small **U-shaped copper shield**
 - Position it over the **three nearby coils (inductors)**
