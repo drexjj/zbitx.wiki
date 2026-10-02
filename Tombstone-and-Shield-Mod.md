@@ -9,6 +9,9 @@ This modification focuses on two key improvements:
 - **Tombstoning sensitive components** to reduce PCB coupling and stray capacitance  
 - **Adding RF shielding** to isolate noisy digital and oscillator sections from the analog RF chain  
 
+
+**See photos at the bottom of this page**
+
 ---
 
 ## Why This Mod Is Needed
@@ -147,6 +150,8 @@ After performing the mod, users typically observe:
 ## Photos
 
 ![v1board](zv1board.jpg)
+![solderbridge](zsolderbridge.png)
+![soldershield](zsoldersheild.png)
 ![shield](zshield.jpg)
 ![tombstone](ztombstone.jpg)
 
