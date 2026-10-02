@@ -117,13 +117,13 @@ Shielding involves adding conductive barriers (typically grounded metal) around 
 
 ### 5. Ground the Shield
 
-- Solder the shield to the **nearest solid ground point**
-- Use:
-  - Ground pad, or  
-  - Ground via  
+- Solder the shield to the capacitors **C52, C56, C58, C60, and C63** near the coils
+- Do not solder the cystal filters!
+- This provides a stable ground point and secures the shield in place
 
 **Important:**
-- Ensure a **low impedance ground connection**
+- Carefully inspect your work for unwanted solder bridges
+- Check with a multimeter in continuity mode
 - Avoid floating shields
 
 ---
