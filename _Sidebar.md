@@ -25,6 +25,7 @@
 
 **Miscellaneous**
 - [PA Hardware Calibration](PA-hardware-Calibration)
+- [V1 Tombstone and Shield Mod](Tombstone-and-Shield-Mod)
 
 **Reference**
 - [Troubleshooting](Troubleshooting)
