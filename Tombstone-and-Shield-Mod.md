@@ -151,7 +151,7 @@ After performing the mod, users typically observe:
 
 ![v1board](zv1board.jpg)
 ![solderbridge](zsolderbridge.png)
-![soldershield](zsoldersheild.png)
+![soldershield](zsoldershield.png)
 ![shield](zshield.jpg)
 ![tombstone](ztombstone.jpg)
 
