@@ -41,7 +41,6 @@ Shielding means placing a grounded conductive barrier around a noise source or a
 - Fine-tip soldering iron
 - Tweezers and magnification
 - Short lengths of thin wire for jumpers
-- **10 pF 0805 capacitor** (replacement for C33)
 - Copper tape or thin copper/brass sheet
 - Kapton tape for insulation
 - Multimeter with continuity mode
@@ -58,10 +57,10 @@ Disconnect power and remove the battery before you begin.
 2. Desolder R70.
 3. Stand it on end and solder it to the pad **closest to the Si5351**.
 
-### Step 2: Replace and tombstone C33
+### Step 2: Tombstone C33
 
 1. Remove the existing **C33**.
-2. Stand a new **10 pF 0805 capacitor** on end and solder it to the pad **closest to the Si5351**.
+2. Stand the capacitor on end and solder it to the pad **closest to the Si5351**.
 
 ### Step 3: Jumper R70 and C33
 
@@ -82,7 +81,7 @@ C33's second pad is now unused. Connect it to the **nearest pad of R41** with a 
 ### Step 5: Build the "dog house" shield
 
 1. Cut and bend a small **U-shaped copper shield** that will cover the **three nearby coils (inductors)** on the top and sides, like a small dog house.
-2. Cover the inside of the shield with Kapton tape.
+2. Cover the inside and outside of the shield with Kapton tape.
 3. Check the fit:
    - The shield must not touch any component leads.
    - Leave a small air gap above the components.
@@ -127,4 +126,4 @@ Results vary with build quality and layout tolerances.
 
 ## Disclaimer
 
-This modification requires fine-pitch soldering and some RF experience. Perform it at your own risk. A poor job can degrade performance or damage the board.
+This modification requires fine-pitch soldering and some RF experience. Perform it at your own risk. A poor job can degrade performance or damage the board. We are not responsible for any damage resulting from this mod. If you have doubts, then please seek a professional technician to perform the work for you.
