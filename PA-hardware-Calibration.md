@@ -1,73 +1,93 @@
+# PA Hardware Calibration
+
 ## Background
 
-zBitx transceivers come from the factory with calibrated PA Amplifier values which are stored in a file on the system and read by the zBitx application when it is running. These values may need fine tuning if the file becomes corrupt or deleted.
+Each zBitx leaves the factory with calibrated PA (power amplifier) values. They are stored in a file that the zBitx application reads when it starts. You may need to recalibrate if that file is corrupted or deleted, or if you want to fine-tune output power.
 
-Similar to the sBitx models, the settings are stored in calibration data file named **hw_settings.ini** located in the _**home/pi/sbitx/data**_ folder. Each band in the file contains values for the frequency range and a scale factor, which sets the mixer input amplification gain level to the RF amplifier chain. In other words, the scale value determines the amount of gain that the amplifier will output from the audio channel.
+As on the sBitx, the values are stored in **`hw_settings.ini`** in the **`/home/pi/sbitx/data`** folder. Each band has a frequency range and a **scale** factor. The scale factor sets the gain of the mixer input to the RF amplifier chain. In other words, it controls how much of the audio signal is passed on to the amplifier, and so how much power the radio puts out.
 
-Here is an example of the 80M band configuration in the file.
-```console
+Example entry for 80 m:
+
+```ini
 [tx_band]
 f_start=3500000
 f_stop=4000000
 scale=0.0042
 ```
 
+> **Scope:** This procedure gives a good starting point, not a precision alignment. Exact alignment needs additional test equipment, voltage and current measurements at specific points on the mainboard, and the two-tone method, which are beyond the scope of this page.
 
-***
-### This procedure outlines the calibration process of the zBitx models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and voltage/current measurements at specific points on the mainboard and using the two-tone method which is beyond the scope of this procedure.
+---
 
+## What You Need
 
-### What's Required?
-* zBitx transceiver
-* 50 Ohm Dummy Load capable of handling at least 10 watts
-* External wattmeter
-* Access to browser VNC or network VNC
-* zBitx HW Calibrator app available in the zBitx Toolbox
+- zBitx transceiver
+- 50 Ω dummy load rated for at least 10 W
+- External wattmeter
+- Access to the radio's desktop through browser VNC or network VNC (see [VNC and Remote Desktop](VNC-and-Remote-Desktop))
+- The **zBitx HW Calibrator** app, available in the zBitx Toolbox
 
+---
+
+## Before You Start: Back Up Your Settings
+
+Make a copy of `hw_settings.ini` before you change anything, for example by renaming it to `hw_settings.ini.bak`. See [Saving Your Configuration Files](Saving-Your-Configuration-Files).
+
+> [!IMPORTANT]
+> **The calibrator removes two settings from the file.** When you save with the HW Calibrator, the following lines are removed from `hw_settings.ini`:
+>
+> ```ini
+> center_bin=xxx
+> ssb_val=x.x
+> ```
+>
+> Write down your current values before you start. When calibration is finished, open `hw_settings.ini` in a text editor and add both lines back by hand with your original values.
+
+---
 
 ## Procedure
-Tip: Rename your hw_settings.ini file if you want to save your old settings.
 
-1. Connect the wattmeter and dummy load to the zBitx via the BNC jack in the following order: zBitx → wattmeter → dummy load.
-2. Power on the zBitx transceiver.
-3. Launch the zBitx HW Calibrator from the zBitx Toolbox.
-4. If the radio isn't currently operating, Press "Start zBitx" from zBitx HW Calibrator and set the Frequency: 3535, Mode: USB, Drive: 100, AGC: OFF, TNDUR: 3, TNPWR: 100, then press the TUNE button.
-5. Observe the power output on the wattmeter. If you missed the reading, activate the TUNE button again.
-6. In the zBitx HW Calibrator, adjust the Scale field incrementally, either increasing or decreasing the value. After each adjustment, press "Save".
-7. Press "Close zBitx" and "Start zBitx" from zBitx HW Calibrator, then test the output with the TUNE button again.
-8. Repeat steps 4 through 7 for each frequency listed in the chart below, and remember to press **SAVE** in the zBitx HW Calibrator after each adjustment.
+1. Connect the wattmeter and dummy load to the zBitx BNC jack in this order:
+   **zBitx → wattmeter → dummy load**
+2. Power on the zBitx.
+3. Open the **zBitx HW Calibrator** from the zBitx Toolbox.
+4. If the radio is not already running, press **Start zBitx** in the HW Calibrator. Then set the radio to:
 
-Note: Make small adjustments in zBitx HW Calibrator and repeat steps 4 and 7 until you achieve the desired output.
-      Typically, increasing the scale factor raises the output power unless oversaturation occurs.
-      The best approach is to gradually increase the scale factor until you reach the target power shown in the chart below.
-      If you raise the scale factor too much, you risk overdriving the output, which can reduce MOSFET lifespan and cause spurious emissions.
-      Decrease the scale factor until you notice a 1-watt drop in power, then make very small adjustments increasing the scale value, such as 0.0045 or 
-      0.0046, to fine-tune output power.
+   | Setting | Value |
+   |---|---|
+   | Frequency | 3535 (or the next frequency from the table below) |
+   | Mode | USB |
+   | Drive | 100 |
+   | AGC | OFF |
+   | TNDUR | 3 |
+   | TNPWR | 100 |
 
+   Press **TUNE**.
+5. Read the output power on the wattmeter. If you missed it, press **TUNE** again.
+6. In the HW Calibrator, adjust the **Scale** value for that band in small steps, then press **Save**.
+7. Press **Close zBitx**, then **Start zBitx**, and press **TUNE** again to check the new output.
+8. Repeat steps 4–7 until the output matches the target in the table below.
+9. Repeat for each frequency in the table. Press **Save** after every adjustment.
+10. When all bands are done, restore the `center_bin` and `ssb_val` lines in `hw_settings.ini` as described above.
 
-This chart shows typical output power per band on a v2 transceiver.
+### Tuning tips
 
-| FREQUENCY | WATTS |
-|----------|------|
-| 3535     | 5.0  |
-| 5330.5   | 4.3  |
-| 7035     | 5    |
-| 10135    | 4.2  |
-| 14035    | 5    |
-| 18068    | 4.2  |
-| 21035    | 3.5  |
-| 24895    | 3.8  |
-| 28035    | 3.5  |
+- Raising the scale factor normally raises output power, until the amplifier saturates.
+- Work up gradually toward the target power. **Do not overdrive the amplifier.** Too much drive shortens MOSFET life and causes spurious emissions.
+- If you have gone too far, decrease the scale factor until output drops by about 1 W, then increase it again in very small steps (for example, 0.0045 → 0.0046) to fine-tune.
 
+---
 
+## Typical Output Power (v2 transceiver)
 
-
-
-
-
-
-
-
-
-
-
+| Frequency (kHz) | Output (W) |
+|---:|---:|
+| 3535 | 4.9 |
+| 5330.5 | 4.1 |
+| 7035 | 5.0 |
+| 10135 | 4.0 |
+| 14035 | 5.0 |
+| 18068 | 4.2 |
+| 21035 | 2.9 |
+| 24895 | 3.8 |
+| 28035 | 3.5 |
