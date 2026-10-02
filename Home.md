@@ -33,6 +33,7 @@ YouTube: [https://www.youtube.com/@radioelectronicshub](https://www.youtube.com/
 | Open the Pi desktop in your browser | [VNC & Remote Desktop](VNC-and-Remote-Desktop) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
 | Calibrate the PA Amplifier | [PA Hardware Calibration](PA-hardware-Calibration) |
+| V1 Tombstone and Shield Mod | [V1 Tombstone and Shield Mod](Tombstone-and-Shield-Mod) |
 | Look up a term | [Glossary](Glossary) |
 
 ---
