@@ -60,8 +60,9 @@ Disconnect power and remove the battery before you begin.
 
 ### Step 2: Tombstone C33
 
-1. Remove the existing **C33**.
-2. Stand the capacitor on end and solder it to the pad **closest to the Si5351**.
+1. Locate **C33** near the Si5351.
+2. Desolder C33.
+3. Stand it on end and solder it to the pad **closest to the Si5351**.
 
 ### Step 3: Jumper R70 and C33
 
