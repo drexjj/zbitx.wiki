@@ -103,6 +103,7 @@ Shielding involves adding conductive barriers (typically grounded metal) around 
 ### 5. Add the “Dog House” Shield
 
 - Fabricate a small **U-shaped copper shield**
+- Cover the shielding material with Kapton tape
 - Position it over the **three nearby coils (inductors)**
 - The shield should resemble a small “dog house” covering the components
 
