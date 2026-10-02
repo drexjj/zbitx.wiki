@@ -1,170 +1,130 @@
 # Tombstone and Shield Modification (zBitx v1)
 
+> **Applies to:** zBitx v1 hardware only. zBitx v2 has improved isolation and does not need this mod.
+
 ## Overview
 
-The **“tombstone and shield” modification** is a hardware improvement for the original zBitx v1 designed to reduce spurious emissions, digital noise coupling, and unwanted mixing artifacts.
+The **tombstone and shield modification** is a hardware improvement for the original zBitx v1. It reduces spurious emissions, digital noise coupling, and unwanted mixing products.
 
-This modification focuses on two key improvements:
+It combines two techniques:
 
-- **Tombstoning sensitive components** to reduce PCB coupling and stray capacitance  
-- **Adding RF shielding** to isolate noisy digital and oscillator sections from the analog RF chain  
+- **Tombstoning** two components near the Si5351 to reduce PCB coupling and stray capacitance
+- **Shielding** the nearby coils to isolate them from the noisy digital and oscillator circuitry
 
-
-**See photos at the bottom of this page**
-
----
-
-## Why This Mod Is Needed
-
-The zBitx v1 design places high-speed digital circuitry (Raspberry Pi, Si5351 clock generator, display) in close proximity to sensitive RF stages.
-
-This can lead to:
-
-- Spurs caused by Si5351 mixing artifacts  
-- Broadband noise from digital switching  
-- Coupling into the IF and RF paths  
-- Degraded spectral purity at lower output power  
-
-The tombstone + shielding approach helps mitigate these issues by reducing parasitic coupling paths and containing radiated noise.
+![zBitx v1 board](zv1board.jpg)
 
 ---
 
-## What “Tombstoning” Means
+## Why This Mod Helps
 
-“Tombstoning” is a technique where a component is mounted vertically (on end) instead of flat on the PCB.
+On the zBitx v1, high-speed digital circuitry (Raspberry Pi, Si5351 clock generator, display) sits close to sensitive RF stages. This can cause:
 
-### Purpose
+- Spurs from Si5351 mixing products
+- Broadband noise from digital switching
+- Noise coupling into the IF and RF paths
+- Degraded spectral purity at lower output power
 
-- Reduce capacitive coupling to the PCB ground plane  
-- Minimize unwanted RF paths  
-- Improve isolation in sensitive nodes  
+Tombstoning and shielding reduce the parasitic coupling paths and contain radiated noise.
 
----
+### What "tombstoning" means
 
-## What “Shielding” Means
+Tombstoning means mounting a surface-mount part on end (vertically) instead of flat on the board, so only one end touches a pad. This reduces capacitive coupling to the ground plane, removes unwanted RF paths, and improves isolation at sensitive nodes.
 
-Shielding involves adding conductive barriers (typically grounded metal) around noise sources or sensitive RF sections.
+### What "shielding" means
 
----
-
-## Required Tools & Materials
-
-- Fine-tip soldering iron  
-- Tweezers and magnification  
-- Small gauge wire (short jumpers)  
-- Kapton tape for electrical insulation
-- Copper tape or thin copper/brass sheet  
+Shielding means placing a grounded conductive barrier around a noise source or a sensitive RF section.
 
 ---
 
-## Step-by-Step Modification
+## Tools and Materials
 
-### 1. Tombstone R70
-
-- Locate **R70** near the Si5351 section  
-- Desolder resistor R70  
-- Mount the resistor vertically (“tombstone”)  
-- Solder it to the pad **closest to the Si5351**
-
----
-
-### 2. Replace and Tombstone C33
-
-- Remove the existing **C33**  
-- Replace it with a **10pF 0805 capacitor**  
-- Mount the capacitor vertically (“tombstone”)  
-- Ensure it is positioned on the pad **closest to the Si5351**
+- Fine-tip soldering iron
+- Tweezers and magnification
+- Short lengths of thin wire for jumpers
+- **10 pF 0805 capacitor** (replacement for C33)
+- Copper tape or thin copper/brass sheet
+- Kapton tape for insulation
+- Multimeter with continuity mode
 
 ---
 
-### 3. Jumper the Open Leads
+## Procedure
 
-- Take a short piece of wire  
-- Connect the **free (lifted) leads of R70 and C33 together**
+Disconnect power and remove the battery before you begin.
 
-**Important:**
-- Keep this connection **as short as possible**
-- Avoid long leads that could act as antennas
+### Step 1: Tombstone R70
 
----
+1. Locate **R70** near the Si5351.
+2. Desolder R70.
+3. Stand it on end and solder it to the pad **closest to the Si5351**.
 
-### 4. Grounding the Abandoned Trace at C33
+### Step 2: Replace and tombstone C33
 
-- Take a short piece of wire or use a solder bridge 
-- Connect the **open pad of C33 and R41 (closest to the C33 pad) together creating a bridge**
+1. Remove the existing **C33**.
+2. Stand a new **10 pF 0805 capacitor** on end and solder it to the pad **closest to the Si5351**.
 
-**Important:**
-- Keep this connection **as short as possible**
-- The pad that is no longer used by C33 and is now grounded to the closest side of R41.
-- This provides an additional 1 to 2 DB spur reduction
+### Step 3: Jumper R70 and C33
 
----
+Connect the free (upper) ends of R70 and C33 with a short piece of wire.
 
-### 5. Add the “Dog House” Shield
+> **Keep this jumper as short as possible.** Long leads can act as antennas.
 
-- Fabricate a small **U-shaped copper shield**
-- Cover the shielding material with Kapton tape
-- Position it over the **three nearby coils (inductors)**
-- The shield should resemble a small “dog house” covering the components
+![Tombstoned R70 and C33](ztombstone.jpg)
 
-#### Shielding Guidelines:
+### Step 4: Ground the unused C33 pad
 
-- Do **not** let the shield touch component leads  
-- Keep a small air gap above components  
-- Ensure the shield fully covers the coil area from the sides and top  
+C33's second pad is now unused. Connect it to the **nearest pad of R41** with a short wire or a solder bridge.
 
----
+> Keep this connection as short as possible. It provides an additional **1–2 dB** of spur reduction.
 
-### 5. Ground the Shield
+![Solder bridge from C33 pad to R41](zsolderbridge.png)
 
-- Solder the shield to the capacitors **C52, C56, C58, C60, and C63** near the coils
-- Do not solder the cystal filters!
-- This provides a stable ground point and secures the shield in place
+### Step 5: Build the "dog house" shield
 
-**Important:**
-- Carefully inspect your work for unwanted solder bridges
-- Check with a multimeter in continuity mode
-- Avoid floating shields
+1. Cut and bend a small **U-shaped copper shield** that will cover the **three nearby coils (inductors)** on the top and sides, like a small dog house.
+2. Cover the inside of the shield with Kapton tape.
+3. Check the fit:
+   - The shield must not touch any component leads.
+   - Leave a small air gap above the components.
+   - The coils should be fully covered from the sides and top.
+
+![Dog house shield](zshield.jpg)
+
+### Step 6: Ground the shield
+
+1. Solder the shield to capacitors **C52, C56, C58, C60, and C63** next to the coils. This grounds the shield and holds it in place.
+2. **Do not solder to the crystal filters.**
+3. Clip the display header leads so they cannot touch the shield.
+
+![Shield soldered in place](zsoldershield.png)
+
+### Step 7: Inspect
+
+- Look carefully for accidental solder bridges.
+- Use a multimeter in continuity mode to confirm the shield is grounded (not floating) and that nothing is shorted.
 
 ---
 
 ## Expected Results
 
-After performing the mod, users typically observe:
+After the mod, users typically see:
 
-- Reduced spur levels  
-- Cleaner transmitted spectrum  
-- Improved performance at lower output power  
-- Reduced digital noise coupling  
+- Lower spur levels
+- A cleaner transmitted spectrum
+- Better performance at lower output power
+- Less digital noise coupling
 
----
-
-## Additional Notes
-
-- This modification is specific to **zBitx v1 hardware**
-- Clip the display leads to ensure that they do not come in contact with the dog house shield.
-- zBitx v2 hardware improves isolation and does not require this mod  
-- Results may vary depending on build quality and layout tolerances  
-
----
-
-## Photos
-
-![v1board](zv1board.jpg)
-![solderbridge](zsolderbridge.png)
-![soldershield](zsoldershield.png)
-![shield](zshield.jpg)
-![tombstone](ztombstone.jpg)
+Results vary with build quality and layout tolerances.
 
 ---
 
 ## References
 
-- https://groups.io/g/BITX20/message/125435  
-- https://groups.io/g/BITX20/message/121775
+- [BITX20 groups.io – message 125435](https://groups.io/g/BITX20/message/125435)
+- [BITX20 groups.io – message 121775](https://groups.io/g/BITX20/message/121775)
 
 ---
 
 ## Disclaimer
 
-This modification requires fine soldering and RF awareness. Perform at your own risk. Improper implementation can degrade performance or damage the board.
+This modification requires fine-pitch soldering and some RF experience. Perform it at your own risk. A poor job can degrade performance or damage the board.
