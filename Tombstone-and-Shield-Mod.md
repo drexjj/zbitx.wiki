@@ -51,10 +51,9 @@ Shielding involves adding conductive barriers (typically grounded metal) around 
 
 - Fine-tip soldering iron  
 - Tweezers and magnification  
-- Small gauge wire (short jumper)  
-- 10pF 0805 SMD capacitor  
+- Small gauge wire (short jumpers)  
+- Kapton tape for electrical insulation
 - Copper tape or thin copper/brass sheet  
-- Ground connection point  
 
 ---
 
@@ -142,6 +141,7 @@ After performing the mod, users typically observe:
 ## Additional Notes
 
 - This modification is specific to **zBitx v1 hardware**
+- Clip the display leads to ensure that they do not come in contact with the dog house shield.
 - zBitx v2 hardware improves isolation and does not require this mod  
 - Results may vary depending on build quality and layout tolerances  
 
