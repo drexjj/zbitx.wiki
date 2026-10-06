@@ -66,7 +66,7 @@ You can operate the zBitx from any of these, and they all stay in sync:
 ## What connects to the outside world
 
 - **Antenna** — to the RF board's antenna jack. Always connect an antenna or dummy load before transmitting.
-- **WiFi** — the Pi's wireless LAN, used for the web interface, VNC, time sync, and internet‑connected apps. See [WiFi Setup](WiFi-Setup).
+- **WiFi** — the Pi's wireless LAN, used for the web interface, VNC, time sync, and software updates. See [WiFi Setup](WiFi-Setup).
 - **USB port** — can act as a **CAT** control interface *or* as a **keyboard/mouse** input, switchable on the fly. See [USB Mode](USB-Mode).
 
 ---
