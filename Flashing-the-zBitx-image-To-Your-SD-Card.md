@@ -7,7 +7,7 @@ Installing a preconfigured Pi OS image on your zBitx is necessary when restoring
 ## Requirements
 ### Hardware
 - A Windows, Mac, or Linux computer
-- A 32GB or larger SD card (backup your data first!)
+- A 32GB or larger SD card _**Do Not Use PNY Brand Cards Because They produce Write Errors**_
 - An SD card reader or USB adapter
 - A hex key
 - zBitx transceiver
