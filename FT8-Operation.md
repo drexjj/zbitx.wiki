@@ -93,7 +93,7 @@ FT8 is a **100%‑duty‑cycle** mode — it transmits at full power for the ent
 
 | Symptom | Likely cause / fix |
 |---|---|
-| No decodes at all | Wrong frequency, wrong mode, or antenna problem. Confirm you're on the band's FT8 frequency in FT8 mode. |
+| No decodes at all | Wrong frequency, wrong mode, no callsign entered, or antenna problem. Confirm you're on the band's FT8 frequency in FT8 mode. |
 | Decodes but poor / few | Clock drift — connect to WiFi for time sync. |
 | Not getting answered | Clock timing, or too little activity. Try a busier band/time. |
 | Accidentally calling stations | Turn **1‑TAP OFF** so taps highlight instead of call. |
