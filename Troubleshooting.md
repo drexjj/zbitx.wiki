@@ -18,6 +18,10 @@ This page collects the most common problems and their fixes. Start with the symp
 
 **If it still won't recall after updating:** the settings file is stored on the Pi under `sbitx/data/user_settings.ini`. On a healthy system the startup log shows a line like `loading settings from /home/pi/sbitx/data/user_settings.ini`. If your system logs a *different* path, or can't write that file, that's the culprit — the software includes a fallback for this, so make sure you're on a current build.
 
+**What gets restored:** your callsign, grid, passkey, last frequency and mode, band‑stack memories, and (since v5.12) whether you were on **VFO A or VFO B**.
+
+**Fresh install defaults:** if you see callsign **`MYCALL`** and a frequency of **7.100 MHz**, the radio is running on its built‑in defaults — either it's a fresh install or your `user_settings.ini` wasn't found. Restore your backup (see [Saving Your Configuration Files](Saving-Your-Configuration-Files)) or re‑enter your settings.
+
 ---
 
 ## The front panel shows blank or default values
@@ -26,7 +30,12 @@ This page collects the most common problems and their fixes. Start with the symp
 
 **Cause:** The panel gets its values from the Pi over I2C. If the panel finished booting *before* the Pi was ready (or the panel reset), it may have missed the initial data.
 
-**Fix:** Current software automatically **re‑syncs all values whenever the panel connects**, so this heals itself within about a second. If it doesn't, update to a current build, and power‑cycle both cleanly. Persistent blank fields point to a panel↔Pi communication problem or a version mismatch.
+**Fix:** Since v5.12 (with panel firmware 5.14f or newer) this heals itself:
+
+- When the panel boots, it asks the Pi for a **full resync**, and the Pi resends every value.
+- If the Pi stops hearing from the panel (after several failed reads in a row — for example a panel reset, reflash, or brown‑out), it marks the panel as gone and resends everything as soon as the panel answers again.
+
+This normally takes about a second. If it doesn't, update both components to current builds and power‑cycle cleanly. Persistent blank fields point to a panel↔Pi communication problem or a version mismatch.
 
 ---
 
@@ -37,6 +46,26 @@ This page collects the most common problems and their fixes. Start with the symp
 **Cause:** The panel asks the Pi for its version when you open Setup; if the reply never arrives, the panel and Pi aren't communicating.
 
 **Fix:** Confirm both are powered and running, check the panel firmware isn't badly mismatched, and update both to current versions. A momentary `---` that fills in is normal.
+
+---
+
+## The radio app hangs, or audio is stuck
+
+**Symptom:** The radio stops responding, there's no receive audio, or the app won't restart because an audio device is "busy".
+
+**Fix:** Use the restart helper script. From a terminal on the Pi (or the Pi desktop over VNC):
+
+```console
+~/sbitx/zrestart.sh
+```
+
+It stops the running zBitx application, shows which processes are holding the sound devices, and starts the application again. If that doesn't clear it, reboot cleanly.
+
+---
+
+## Can't log in to the web interface with my passkey
+
+Since v5.12 the passkey is **case‑sensitive** and stored exactly as typed. If you set it on the front panel with an older version, it was saved in all uppercase — try typing it in uppercase, or re‑enter it under **Menu → SETUP**. See [Setup Menu](Front-Panel-Setup-Menu).
 
 ---
 
@@ -65,7 +94,7 @@ See [FT8 Operation](FT8-Operation).
 
 **Symptom:** The web interface shows 0 watts / SWR 1.0 during transmit, or an obviously wrong scale.
 
-**Fix:** This was fixed in a software update — the meters now update from both power and SWR data, show live values during transmit, and use a 0–5 W / 1.0–5.0 SWR scale suited to the QRP radio. [Update your software](Upgrading-the-Software) and refresh your browser.
+**Fix:** This was fixed in v5.10 and again in v5.13 — the meters now update from both power and SWR data, show live values during transmit, and use a 0–5 W / 1.0–5.0 SWR scale suited to the QRP radio. [Update your software](Upgrading-the-Software) and refresh your browser.
 
 ---
 

@@ -24,7 +24,9 @@ Open **Menu → CW_INPUT** and tap to cycle through the keyer types. Pick the on
 | **ULTIMAT** | Prefer an **ultimatic** keyer's behavior |
 | **BUG** | Want **semi‑automatic "bug"** emulation (auto dits, manual dahs) |
 
-**Not sure?** Straight‑key operators pick **STRAIGHT**. Paddle operators who don't have a strong preference usually start with **IAMBICA**.
+**Not sure?** Straight‑key operators pick **STRAIGHT**. Paddle operators who don't have a strong preference usually start with **IAMBIC** (mode A).
+
+> **Smoother keying since v5.13.** The CW handler now buffers key and paddle events, so element timing stays clean even when the radio is busy with other work. Thanks to PA3CNO for this improvement. The waterfall also scrolls faster in CW mode, making it easier to spot signals as they appear.
 
 > Iambic A vs B is about what happens when you release both paddles mid‑character. If your keyer "adds an extra element," try switching between A and B.
 

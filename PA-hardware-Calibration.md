@@ -17,9 +17,44 @@ scale=0.0042
 
 > **Scope:** This procedure gives a good starting point, not a precision alignment. Exact alignment needs additional test equipment, voltage and current measurements at specific points on the mainboard, and the two-tone method, which are beyond the scope of this page.
 
+There are two ways to calibrate:
+
+- **[Automatic calibration](#automatic-calibration-zbitx-autocal)** with the **zBitx Autocal** app (added with v5.11) — the easiest option for most operators.
+- **[Manual calibration](#manual-calibration-hw-calibrator)** with the **zBitx HW Calibrator** app — for fine‑tuning individual bands, or as a fallback.
+
+Whichever you use, [back up your settings first](#before-you-start-back-up-your-settings).
+
 ---
 
-## What You Need
+## Automatic Calibration (zBitx Autocal)
+
+**zBitx Autocal** steps through each band and sets the scale factor automatically, pushing output to the highest usable level while avoiding distortion and overdriving the PA. It runs on the radio's desktop and is included in the zBitx Toolbox.
+
+### Before you start
+
+The app asks you to confirm these pre‑flight safety checks before it will begin:
+
+- A **50 Ω dummy load rated for at least 10 W** is connected to the antenna jack.
+- **Batteries are charged** (if your radio runs on batteries).
+- The **heatsink is cool**. On the **v1** zBitx a **cooling fan is required** during calibration.
+
+### Running it
+
+1. Back up `hw_settings.ini` (see below).
+2. Open the radio's desktop through VNC (see [VNC and Remote Desktop](VNC-and-Remote-Desktop)).
+3. Open the **zBitx Toolbox** and launch **zBitx Autocal**.
+4. Press **Connect** to connect the app to the radio.
+5. Confirm the pre‑flight checks and start the calibration.
+6. Let it run. It takes roughly **6–10 minutes**. You'll hear the CW sidetone while it is working; the sidetone stops when calibration is complete.
+7. Press **Disconnect** when finished.
+
+If you want to adjust a particular band afterwards, use the manual procedure below.
+
+---
+
+## Manual Calibration (HW Calibrator)
+
+### What You Need
 
 - zBitx transceiver
 - 50 Ω dummy load rated for at least 10 W
@@ -29,7 +64,7 @@ scale=0.0042
 
 ---
 
-## Before You Start: Back Up Your Settings
+### Before You Start: Back Up Your Settings
 
 Make a copy of `hw_settings.ini` before you change anything, for example by renaming it to `hw_settings.ini.bak`. See [Saving Your Configuration Files](Saving-Your-Configuration-Files).
 
@@ -45,7 +80,7 @@ Make a copy of `hw_settings.ini` before you change anything, for example by rena
 
 ---
 
-## Procedure
+### Procedure
 
 1. Connect the wattmeter and dummy load to the zBitx BNC jack in this order:
    **zBitx → wattmeter → dummy load**
@@ -70,7 +105,7 @@ Make a copy of `hw_settings.ini` before you change anything, for example by rena
 9. Repeat for each frequency in the table. Press **Save** after every adjustment.
 10. When all bands are done, restore the `center_bin` and `ssb_val` lines in `hw_settings.ini` as described above.
 
-### Tuning tips
+#### Tuning tips
 
 - Raising the scale factor normally raises output power, until the amplifier saturates.
 - Work up gradually toward the target power. **Do not overdrive the amplifier.** Too much drive shortens MOSFET life and causes spurious emissions.

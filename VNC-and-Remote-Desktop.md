@@ -13,11 +13,12 @@ In the [web interface](Voice-and-Digital-Modes), the **VNC** button launches the
 ## Opening the desktop
 
 1. Make sure the radio is on your network ([WiFi Setup](WiFi-Setup)).
-2. Remember the IP address from the Wifi menu and use that if you are unable to connect to https://zbitx.local:8443
-2. Open the [web interface](Voice-and-Digital-Modes) in your browser and log in.
+2. Open the [web interface](Voice-and-Digital-Modes) at **https://zbitx.local:8443** and log in. If that name doesn't resolve on your network, use the IP address shown in the WiFi menu instead (see the certificate note below).
 3. Click the **VNC** button.
 4. The desktop starts up (this takes a few seconds while the virtual display comes up) and opens in a **new browser window**.
 5. Interact with the desktop — launch WSJT‑X, adjust settings, whatever you need.
+
+> **Certificate note:** Since v5.11 the radio's SSL certificate is issued for the name `zbitx.local`. Connecting by name is preferred. If you connect by IP address instead, your browser may warn that the certificate doesn't match the site name — that's expected, and you can proceed.
 
 
 ---

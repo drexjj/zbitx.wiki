@@ -31,7 +31,7 @@ The web interface is one of the zBitx's best features — it turns any phone, ta
 
 1. Make sure the radio is [connected to WiFi](WiFi-Setup) (or on your wired network).
 2. Find the radio's address — it's shown on the front panel Wifi menu, or check your router.
-3. Open a web browser on your device and go to the radio's address or use https://zbitx.local:8443
+3. Open a web browser on your device and go to **https://zbitx.local:8443**. If that name doesn't resolve on your network, use the radio's IP address instead. (Since v5.11 the radio's certificate is issued for `zbitx.local`, so connecting by IP may show a certificate‑name warning — that's expected.)
 4. Log in with your **passkey** (set in [Setup](Front-Panel-Setup-Menu)).
 
 ### What the web interface gives you

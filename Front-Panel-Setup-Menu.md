@@ -54,6 +54,8 @@ The **PASS KEY** protects remote access to your radio (for example, controlling 
 3. Type your chosen key.
 4. Close the keyboard.
 
+> **The passkey is case‑sensitive.** Since v5.12 it is stored exactly as you type it, and you must enter it the same way at the web interface login. (Callsign and grid are still converted to uppercase.) If you set your passkey on the front panel *before* v5.12, it was stored in all uppercase — re‑enter it after upgrading, or log in to the web interface using uppercase.
+
 > Treat this like a password — if you plan to expose the web interface beyond your local network, choose something not easily guessed.
 
 ---
@@ -62,8 +64,8 @@ The **PASS KEY** protects remote access to your radio (for example, controlling 
 
 The two version lines in the Setup menu are **display only** — you can't edit them, but they're important:
 
-- **Panel version** — the firmware running on the front‑panel Pico (e.g. `5.11f`).
-- **Software version** — the zBitx application on the Pi (e.g. `zbitx v5.09s`).
+- **Panel version** — the firmware running on the front‑panel Pico (e.g. `5.15f`).
+- **Software version** — the zBitx application on the Pi (e.g. `zbitx v5.14s`).
 
 Use these when you [upgrade](Upgrading-the-Software): each Pi release lists the minimum panel firmware it requires, and this is how you confirm the two are compatible.
 

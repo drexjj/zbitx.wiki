@@ -24,7 +24,7 @@ Tap **CW_INPUT** to cycle through the keyer modes, which determine how the radio
 | **ULTIMAT** | Ultimatic keyer |
 | **BUG** | Semi‑automatic "bug" emulation |
 
-Pick the one that matches your key and sending style. If you're not sure, most paddle users want **IAMBICA**; straight‑key users want **STRAIGHT**.
+Pick the one that matches your key and sending style. If you're not sure, most paddle users want **IAMBIC** (mode A); straight‑key users want **STRAIGHT**.
 
 ### CW_DELAY — break‑in delay
 

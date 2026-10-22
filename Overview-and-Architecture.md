@@ -33,8 +33,8 @@ The zBitx is a software‑defined QRP transceiver. Three "brains" cooperate:
 
 Because there are two computers, there are **two pieces of software**, and they are versioned separately:
 
-- **Pi application** — lives in the `zbitx` repository. This is what `make` builds and what runs on the Pi. Its version looks like `v5.09`.
-- **Front‑panel firmware** — lives in the `zbitxfrontpanel` repository as source, and is distributed as a compiled `.uf2` file. Its version looks like `5.11f`.
+- **Pi application** — lives in the `zbitx` repository. This is what `make` builds and what runs on the Pi. Its version looks like `v5.14s`. It runs **headless** — there is no zBitx window on the Pi's desktop; you control the radio from the front panel or the web interface.
+- **Front‑panel firmware** — lives in the `zbitxfrontpanel` repository as source, and is distributed as a compiled `.uf2` file. Its version looks like `5.15f`.
 
 Every Pi release states the **minimum front‑panel firmware** it requires. If the two are mismatched you can get odd behavior — missing menu items, blank fields, or features that don't respond. When in doubt, update both and check the project's release notes in the repository.
 
@@ -61,7 +61,7 @@ You can operate the zBitx from any of these, and they all stay in sync:
 
 1. **Front panel** — the touchscreen and knob on the radio itself. See [Front Panel Operation](Front-Panel-Operation).
 2. **Web interface** — point a browser on your phone, tablet, or computer at the radio's address. Great for a bigger screen, remote tuning, and even transmitting voice using your device's microphone.
-3. **The Pi desktop** — the Raspberry Pi's own graphical desktop, which you can reach with a screen and keyboard, or remotely through [VNC](VNC-and-Remote-Desktop).
+3. **The Pi desktop** — the Raspberry Pi's own graphical desktop, which you can reach with a screen and keyboard, or remotely through [VNC](VNC-and-Remote-Desktop). The desktop is where you run **companion apps** — the zBitx Toolbox, WSJT‑X, JS8Call, fldigi and similar — which talk to the radio over CAT and the audio loopbacks. Since v5.14 the zBitx application itself has no desktop window (the old GTK interface has been removed).
 
 ## What connects to the outside world
 

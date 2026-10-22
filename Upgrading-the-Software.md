@@ -19,6 +19,16 @@ If the release you're installing needs a newer panel firmware than you have, you
 
 Check your current versions any time under **Menu → SETUP** on the front panel.
 
+### Version pairing at a glance
+
+| Pi software | Minimum front‑panel firmware |
+|---|---|
+| v5.14s | 5.15f |
+| v5.12s – v5.13s | 5.14f |
+| v5.08 – v5.11 | 5.11f |
+
+The release notes are always the final word — this table is a convenience.
+
 ---
 
 ## Upgrading the Pi software
@@ -38,7 +48,7 @@ Under the hood this:
 
 1. Stashes any local changes so they don't block the update,
 2. Pulls the latest code from the repository,
-3. Rebuilds the FT8 library and then the main application,
+3. Rebuilds the application (since v5.14 the FT8 library is compiled as part of the main build — there is no separate FT8 library step),
 4. Prints a success message when done.
 
 When it finishes, restart the software (or reboot the Pi) so the new build takes effect.

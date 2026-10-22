@@ -38,7 +38,7 @@ Plain‑language definitions of terms used throughout this manual and on the rad
 
 **Hamlib** — A widely‑used library/standard for computer rig control. The zBitx's CAT server speaks it, so most logging and digital software can control the radio.
 
-**Headless** — Running the Pi application without its graphical (GTK) window — the configuration used when the front panel and web interface are the control surfaces rather than a monitor on the Pi.
+**Headless** — Running the Pi application without a graphical window on the Pi, with the front panel and web interface as the control surfaces. Since v5.14 this is the only configuration: the old GTK window has been removed.
 
 **I2C** — The two‑wire communication bus the Pi and the front‑panel Pico use to exchange field values and commands.
 

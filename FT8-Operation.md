@@ -27,6 +27,34 @@ The decode list is color‑coded so you can quickly see what's what — for exam
 
 ---
 
+## Filtering the decode list (ALL / CQ ONLY)
+
+*Added in v5.14 (requires front‑panel firmware 5.15f or newer).*
+
+A busy band can fill the decode list faster than you can read it. The **ALL / CQ ONLY** filter cuts it down:
+
+- **ALL** — every decoded message is shown (the classic behavior).
+- **CQ ONLY** — only stations calling CQ are shown, **plus anything to or from your own callsign**, so a QSO in progress never disappears from view.
+
+Where to find it:
+
+- **Front panel** — a slim **ALL / CQ ONLY** switch sits above the FT8 decode list. Tap it, or turn the encoder to flip it. (The switch takes a little space, so the panel list now shows 9 rows instead of 11.)
+- **Web interface** — an **All / CQ** switch in the header of the **Band Activity** list. The **RX Frequency** list is never filtered.
+
+The setting is saved with your other settings and stays in sync: flip it on the panel and the web interface follows, and vice versa.
+
+---
+
+## Compound and non‑standard callsigns
+
+*Added in v5.14.*
+
+The radio now decodes, displays, and can call stations with compound or non‑standard callsigns, such as `PJ4/K1ABC` or `K1ABC/P`, including special CQ forms. Click or tap them like any other station.
+
+FT8 sometimes sends these calls as a short **hash** instead of the full callsign. The radio remembers every full callsign it hears (and your own), so most hashed calls are shown as plain callsigns. If you see a call shown in angle brackets like `<...>`, the radio hasn't heard that station's full call yet. It **won't answer an unresolved `<...>` call** — wait until the station sends its full callsign (usually in its CQ) and it will resolve.
+
+---
+
 ## Calling a station (tap to call)
 
 The zBitx has a **tap‑to‑call** feature that makes working FT8 fast:
@@ -97,7 +125,11 @@ FT8 is a **100%‑duty‑cycle** mode — it transmits at full power for the ent
 | Decodes but poor / few | Clock drift — connect to WiFi for time sync. |
 | Not getting answered | Clock timing, or too little activity. Try a busier band/time. |
 | Accidentally calling stations | Turn **1‑TAP OFF** so taps highlight instead of call. |
-| Web decode list looks doubled | Update to current software — a fix ensures each transmission shows once per pane. |
+| Web decode list looks doubled | Update to v5.10 or newer — each transmission now shows once per pane. |
+| Messages addressed to my call are missing from the list | Fixed in v5.14 / panel firmware 5.15f. Update both. |
+| List only shows CQ calls | The filter is set to **CQ ONLY** — switch it back to **ALL** (see above). |
+| A callsign shows as `<...>` and I can't call it | It's a hashed call the radio hasn't resolved yet. Wait until that station sends its full call. |
+| Compound calls like `PJ4/K1ABC` don't appear | Update to v5.14 or newer. |
 
 ---
 
