@@ -55,19 +55,22 @@ All of your operating settings — callsign, grid, passkey, last frequency, per�
 
 The Pi saves this file automatically: a few seconds after you change something, when you key up to transmit, and on a clean shutdown. See [Troubleshooting](Troubleshooting) if settings aren't being remembered.
 
-## The three ways to control the radio
+## Ways to control the radio
 
 You can operate the zBitx from any of these, and they all stay in sync:
 
 1. **Front panel** — the touchscreen and knob on the radio itself. See [Front Panel Operation](Front-Panel-Operation).
 2. **Web interface** — point a browser on your phone, tablet, or computer at the radio's address. Great for a bigger screen, remote tuning, and even transmitting voice using your device's microphone.
 3. **The Pi desktop** — the Raspberry Pi's own graphical desktop, which you can reach with a screen and keyboard, or remotely through [VNC](VNC-and-Remote-Desktop). The desktop is where you run **companion apps** — the zBitx Toolbox, WSJT‑X, JS8Call, fldigi and similar — which talk to the radio over CAT and the audio loopbacks. Since v5.14 the zBitx application itself has no desktop window (the old GTK interface has been removed).
+4. **The zBitx Remote app** — a native Android app for operating from your phone at home, in the field over a hotspot, or anywhere via Tailscale. See [zBitx Remote App](zBitx-Remote-App).
+5. **Computer software over the network** — TCI apps such as SDR Oxide, JTDX and WSJT‑X Improved, Hamlib (port 4532), and HPSDR Protocol 1 panadapters. See [TCI & SDR Apps](TCI-and-SDR-Apps).
 
 ## What connects to the outside world
 
 - **Antenna** — to the RF board's antenna jack. Always connect an antenna or dummy load before transmitting.
 - **WiFi** — the Pi's wireless LAN, used for the web interface, VNC, time sync, and software updates. See [WiFi Setup](WiFi-Setup).
 - **USB port** — can act as a **CAT** control interface *or* as a **keyboard/mouse** input, switchable on the fly. See [USB Mode](USB-Mode).
+- **Network services** — the web interface and remote app (HTTPS port 8443), Hamlib CAT (TCP 4532), TCI (TCP 50001) and HPSDR Protocol 1 (UDP 1024).
 
 ---
 

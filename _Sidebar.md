@@ -22,6 +22,8 @@
 - [WiFi Setup](WiFi-Setup)
 - [USB Mode](USB-Mode)
 - [VNC & Remote Desktop](VNC-and-Remote-Desktop)
+- [zBitx Remote App (Android)](zBitx-Remote-App)
+- [TCI & SDR Apps](TCI-and-SDR-Apps)
 
 **Miscellaneous**
 - [PA Hardware Calibration](PA-hardware-Calibration)

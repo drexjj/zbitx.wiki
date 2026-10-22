@@ -22,7 +22,7 @@ YouTube: [https://www.youtube.com/@radioelectronicshub](https://www.youtube.com/
 | Understand what the radio is and how the parts fit together | [Overview & Architecture](Overview-and-Architecture) |
 | Save your configuration files | [Save your config files](Saving-Your-Configuration-Files) |
 | Put the software on a fresh SD card | [Installation & Flashing](Installation-and-Flashing) |
-| Update to a newer version | [Upgrading the Software](Upgrading-the-Software) |
+| Update to a newer version (Menu → UPDATE) | [Upgrading the Software](Upgrading-the-Software) |
 | Learn the touchscreen and knob | [Front Panel Operation](Front-Panel-Operation) |
 | Set your callsign, grid, and passkey | [Front Panel — Setup Menu](Front-Panel-Setup-Menu) |
 | Operate FT8 | [FT8 Operation](FT8-Operation) |
@@ -31,6 +31,8 @@ YouTube: [https://www.youtube.com/@radioelectronicshub](https://www.youtube.com/
 | Connect the radio to WiFi | [WiFi Setup](WiFi-Setup) |
 | Switch the USB port between CAT and keyboard/mouse | [USB Mode](USB-Mode) |
 | Open the Pi desktop in your browser | [VNC & Remote Desktop](VNC-and-Remote-Desktop) |
+| Operate from your Android phone, at home or away | [zBitx Remote App](zBitx-Remote-App) |
+| Connect SDR Oxide, JTDX or other software over the network (TCI) | [TCI & SDR Apps](TCI-and-SDR-Apps) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
 | Calibrate the PA Amplifier | [PA Hardware Calibration](PA-hardware-Calibration) |
 | V1 Tombstone and Shield Mod | [V1 Tombstone and Shield Mod](Tombstone-and-Shield-Mod) |
@@ -43,8 +45,10 @@ YouTube: [https://www.youtube.com/@radioelectronicshub](https://www.youtube.com/
 - **Power:** 5 W maximum (QRP)
 - **Bands:** 80, 60, 40, 30, 20, 17, 15, 12, 10 meters
 - **Modes:** USB, LSB, CW, CWR, FT8/digital, and more
-- **Control surfaces:** front‑panel 3.5″ touchscreen + encoder knob, a web interface (phone/tablet/laptop), and the Pi's own desktop (via screen or VNC)
-- **CAT control:** built‑in hamlib‑compatible server for logging and digital‑mode software
+- **Control surfaces:** front‑panel 3.5″ touchscreen + encoder knob, a web interface (phone/tablet/laptop), the [zBitx Remote](zBitx-Remote-App) Android app, and the Pi's own desktop (via screen or VNC)
+- **CAT control:** built‑in hamlib‑compatible server (network port 4532, or USB) for logging and digital‑mode software
+- **Network control:** TCI server (port 50001) for SDR Oxide, JTDX, WSJT‑X Improved and more, plus an HPSDR Protocol 1 panadapter feed. See [TCI & SDR Apps](TCI-and-SDR-Apps)
+- **Updates:** one tap from the front panel, **Menu → UPDATE**. See [Upgrading the Software](Upgrading-the-Software)
 
 ---
 

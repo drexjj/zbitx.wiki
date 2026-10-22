@@ -69,6 +69,12 @@ Since v5.12 the passkey is **case‑sensitive** and stored exactly as typed. If 
 
 ---
 
+## The web interface or remote app keeps logging me out
+
+The radio allows **one remote session at a time**. Logging in from the web interface on another device, or from the [zBitx Remote](zBitx-Remote-App) app, ends the previous session. Close the extra browser tabs or devices and log in again. The front panel isn't affected, and [TCI apps](TCI-and-SDR-Apps) connect separately.
+
+---
+
 ## WiFi won't connect
 
 See the full [WiFi Setup](WiFi-Setup) page. The short version:

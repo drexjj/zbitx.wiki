@@ -106,7 +106,7 @@ When you key up (via PTT, a CW key, or a digital transmission), the panel switch
 
 ## The Menu button
 
-The **Menu** (or the menu control) opens the **Radio** menu — a list that includes the band buttons, VFO/SPLIT/RIT, the **1‑TAP** FT8 toggle, **SETUP**, CW input options, **SIDETONE**, **MACRO**, **USB** mode, **OPTIONS**, **WIFI**, and **SHUTDOWN**.
+The **Menu** (or the menu control) opens the **Radio** menu — a list that includes the band buttons, VFO/SPLIT/RIT, the **1‑TAP** FT8 toggle, **SETUP**, CW input options, **SIDETONE**, **MACRO**, **USB** mode, **OPTIONS**, **WIFI**, **UPDATE** (software update, see [Upgrading the Software](Upgrading-the-Software)), and **SHUTDOWN**.
 
 The most important menu items each have their own page:
 

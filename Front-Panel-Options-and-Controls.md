@@ -2,9 +2,9 @@
 
 Beyond the everyday controls on the main screen, the **Radio** menu holds a set of additional controls for CW, tuning, DSP, and the special features. This page describes what each does. Open the menu with **Menu**, then pick the item you want.
 
-The full Radio menu contains: the band buttons, **VFO / SPLIT / RIT**, **1‑TAP**, **SETUP**, **CW_INPUT**, **CW_DELAY**, **SIDETONE**, **MACRO**, **USB**, **OPTIONS**, **WIFI**, **SHUTDOWN**, and **CLOSE**.
+The full Radio menu contains: the band buttons, **VFO / SPLIT / RIT**, **1‑TAP**, **SETUP**, **CW_INPUT**, **CW_DELAY**, **SIDETONE**, **MACRO**, **USB**, **OPTIONS**, **WIFI**, **CLOSE**, **UPDATE**, and **SHUTDOWN**.
 
-Items with their own pages: [SETUP](Front-Panel-Setup-Menu) · [USB](USB-Mode) · [WIFI](WiFi-Setup).
+Items with their own pages: [SETUP](Front-Panel-Setup-Menu) · [USB](USB-Mode) · [WIFI](WiFi-Setup) · [UPDATE](Upgrading-the-Software).
 
 ---
 

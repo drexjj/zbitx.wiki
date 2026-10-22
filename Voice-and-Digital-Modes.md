@@ -56,6 +56,10 @@ It is not recommended to install and run third-party applications on the Raspber
 
 You can also connect an **external PC** and run your software there, using the radio's **USB port in CAT mode** for control. See [USB Mode](USB-Mode) for how to switch the port to CAT.
 
+### On an external computer (over the network, TCI)
+
+Since v5.15, programs that support **TCI**, such as **SDR Oxide**, **JTDX**, **WSJT‑X Improved** and **MSHV**, can connect to the radio over WiFi with **no cable and no audio setup**. Control, receive audio and transmit audio all travel over one network connection. See [TCI & SDR Apps](TCI-and-SDR-Apps).
+
 ---
 
 ## CAT control (for logging and digital software)
@@ -63,7 +67,10 @@ You can also connect an **external PC** and run your software there, using the r
 The zBitx runs a built‑in **hamlib‑compatible CAT server**. Logging programs and digital‑mode software use CAT to read and set your frequency, mode, and PTT.
 
 - For software on an **external computer**, put the **USB port in CAT mode** ([USB Mode](USB-Mode)) and point your program at it as a hamlib/rig‑control device.
+- Over the **network**, programs can use Hamlib's **NET rigctl** rig type at `zbitx.local:4532` (or `<radio-IP>:4532`).
 - Set the mode on the front panel to DIGI.
+
+> If your program supports **TCI**, prefer it over Hamlib. It also carries the audio, so you don't need loopbacks or sound‑card setup. See [TCI & SDR Apps](TCI-and-SDR-Apps).
 
 ---
 
@@ -73,8 +80,11 @@ The zBitx runs a built‑in **hamlib‑compatible CAT server**. Logging programs
 |---|---|
 | Casual FT8/CW without extra gear | Built‑in modes on the front panel |
 | A big screen and remote voice TX | The **web interface** |
-| Your favorite logger/software on a laptop like WSJT‑X/JS8Call/FlDigi/FreeDV | **USB CAT mode** to an external computer |
+| Operate from your Android phone, at home, in the field or away | The **[zBitx Remote](zBitx-Remote-App)** app |
+| A full panadapter and keyboard CW on a computer | **[SDR Oxide over TCI](TCI-and-SDR-Apps)** (48 kHz) |
+| FT8/FT4 on a laptop with no cables | **JTDX** or **WSJT‑X Improved** over **[TCI](TCI-and-SDR-Apps)** |
+| Your favorite logger/software on a laptop like WSJT‑X/JS8Call/FlDigi/FreeDV | **USB CAT mode** to an external computer, or Hamlib over the network (port 4532) |
 
 ---
 
-**Related:** [FT8 Operation »](FT8-Operation) · [VNC & Remote Desktop »](VNC-and-Remote-Desktop) · [USB Mode »](USB-Mode)
+**Related:** [FT8 Operation »](FT8-Operation) · [VNC & Remote Desktop »](VNC-and-Remote-Desktop) · [USB Mode »](USB-Mode) · [TCI & SDR Apps »](TCI-and-SDR-Apps) · [zBitx Remote App »](zBitx-Remote-App)

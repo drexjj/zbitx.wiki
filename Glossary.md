@@ -40,9 +40,13 @@ Plain‑language definitions of terms used throughout this manual and on the rad
 
 **Headless** — Running the Pi application without a graphical window on the Pi, with the front panel and web interface as the control surfaces. Since v5.14 this is the only configuration: the old GTK window has been removed.
 
+**HPSDR Protocol 1** — An open network protocol used by SDR programs such as SparkSDR, Thetis and SDR Console. The zBitx can send them its receive I/Q as a panadapter feed. See [TCI & SDR Apps](TCI-and-SDR-Apps).
+
 **I2C** — The two‑wire communication bus the Pi and the front‑panel Pico use to exchange field values and commands.
 
 **Iambic (mode A / B)** — Paddle keyer behavior. Mode A and Mode B differ in what happens when you release both paddles mid‑character. Set via CW_INPUT.
+
+**I/Q** — The raw two‑channel signal an SDR program uses to draw a panadapter and demodulate signals itself.
 
 **IP address** — The radio's address on your network (e.g. `192.168.1.42`), shown on the WiFi status line. Type it into a browser to reach the web interface.
 
@@ -72,6 +76,10 @@ Plain‑language definitions of terms used throughout this manual and on the rad
 
 **Sidetone** — The tone you hear locally while sending CW (not transmitted). Set its pitch/level to taste.
 
+**Tailscale** — A free private‑network (VPN) service used to reach the radio securely over the internet, for example from the [zBitx Remote](zBitx-Remote-App) app, without opening ports on your router.
+
+**TCI (Transceiver Control Interface)** — A network protocol that carries control, receive and transmit audio, I/Q and CW over one connection. The zBitx runs a TCI server on port 50001. See [TCI & SDR Apps](TCI-and-SDR-Apps).
+
 **TNPWR / TNDUR** — Tune power and tune duration: the power level and time length of the tune carrier used to adjust an antenna tuner.
 
 **TXMON (Transmit Monitor)** — Lets you hear your own transmitted audio to check quality.
@@ -79,6 +87,8 @@ Plain‑language definitions of terms used throughout this manual and on the rad
 **Ultimatic** — A keyer mode where holding both paddles sends a stream of the last‑pressed element. Select CW_INPUT → ULTIMAT.
 
 **UF2** — The file format used to flash firmware onto the RP2040 (Pico) by drag‑and‑drop. The front‑panel firmware is distributed as a `.uf2`.
+
+**UPDATE** — The front‑panel menu button that updates both the Pi software and the front‑panel firmware over WiFi. See [Upgrading the Software](Upgrading-the-Software).
 
 **VFO (Variable Frequency Oscillator)** — Your tuning "dial." The radio has VFO A and VFO B, used for split operation and quick frequency swaps.
 
