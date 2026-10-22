@@ -96,16 +96,26 @@ Classic SDR programs that speak openHPSDR **Protocol 1** see the zBitx as a sing
 
 ## Advanced settings
 
-Both servers are configured in `~/sbitx/data/hw_settings.ini`. Add the line anywhere in the file, then restart the zBitx software. Most operators never need these.
+Both servers work out of the box, and most operators never need these settings. To change one, add a `name=value` line to `~/sbitx/data/hw_settings.ini`, for example:
+
+```ini
+tci_port=50001
+iq_swap=1
+```
+
+Put the lines at the **very top of the file**, before any `[section]` header (such as `[tcxo]` or `[tx_band]`), so they're easy to find and can't get mixed up with a section. The settings are read only when the zBitx software starts, so **restart the software or reboot** after editing.
 
 | Setting | Default | What it does |
 |---|---|---|
 | `tci_port` | `50001` | TCI port. `0` turns TCI off. |
-| `tci_bind` | (all) | Listen on one address only, e.g. `127.0.0.1` to allow only apps running on the Pi itself. |
+| `tci_bind` | (all) | Listen on one IPv4 address only, e.g. `127.0.0.1` to allow only apps running on the Pi itself. Must be a numeric address, not a name. |
 | `hpsdr_enable` | `1` | `0` turns HPSDR Protocol 1 off. |
 | `hpsdr_allow_mox` | `0` | `1` lets the SDR program's MOX key the radio (TX audio comes from the loopback; the program's own TX signal isn't used). |
 | `hpsdr_iq_gain_db` | `0` | Extra gain on the HPSDR I/Q. |
 | `iq_swap` | `0` | `1` swaps I and Q, if signals appear mirrored (a carrier above the dial shows below center). |
+
+> [!WARNING]
+> **PA calibration removes these lines.** When **zBitx Autocal** finishes, the radio rewrites `hw_settings.ini` with only its calibration values, and any settings you added here are deleted. The **HW Calibrator** app rewrites the file when it saves too, and may remove them the same way. After calibrating, check the file and add your lines back. See [PA Hardware Calibration](PA-hardware-Calibration).
 
 > Back up `hw_settings.ini` before editing it. It holds your PA calibration. See [Saving Your Configuration Files](Saving-Your-Configuration-Files).
 

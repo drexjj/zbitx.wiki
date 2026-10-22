@@ -45,8 +45,27 @@ The app asks you to confirm these pre‑flight safety checks before it will begi
 3. Open the **zBitx Toolbox** and launch **zBitx Autocal**.
 4. Press **Connect** to connect the app to the radio.
 5. Confirm the pre‑flight checks and start the calibration.
-6. Let it run. It takes roughly **6–10 minutes**. You'll hear the CW sidetone while it is working; the sidetone stops when calibration is complete.
-7. Press **Disconnect** when finished.
+6. Let it run. It takes roughly **5–9 minutes** and **can't be stopped once started**. Turn the radio's sidetone volume up first: you'll hear a series of steady tones while it works, and the tones stop when it's finished. Don't touch the radio until they do.
+7. Press **Disconnect**.
+8. **Restore the lines Autocal removed** (see the warning below).
+9. **Power‑cycle the radio.**
+
+> [!IMPORTANT]
+> **Autocal rewrites `hw_settings.ini` and keeps only the calibration values.** When it finishes, the file contains just `bfo_freq` and the `[tx_band]` entries. Everything else is removed, including:
+>
+> ```ini
+> center_bin=xxx
+> ssb_val=x.x
+> hw=x
+> [tcxo]
+> cal=xxx
+> ```
+>
+> and any TCI or HPSDR settings you added (see [TCI & SDR Apps](TCI-and-SDR-Apps#advanced-settings)). Before you start, **copy `hw_settings.ini` somewhere safe**. Afterwards, open both files in a text editor and copy back every line that's missing from the new file:
+>
+> - Paste them at the **top of the file**, after `bfo_freq=` and **above the first `[tx_band]`**.
+> - Put the plain `name=value` lines first, and the `[tcxo]` header with its `cal=` line last, just before the first `[tx_band]`. `cal=` is ignored if it isn't directly under `[tcxo]`.
+> - Keep the new `scale=` values. Those are the new calibration.
 
 If you want to adjust a particular band afterwards, use the manual procedure below.
 
