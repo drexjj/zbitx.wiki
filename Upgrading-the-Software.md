@@ -104,7 +104,7 @@ The script keeps your settings, downloads the latest code for the branch you're 
 Panels older than 5.16f can't receive firmware over the internal link, so the first jump to 5.16f or newer has to be done by USB:
 
 1. Download the newest `.uf2` from the front‑panel repository's [build folder](https://github.com/drexjj/zbitxfrontpanel/tree/main/build).
-2. Put the Pico into bootloader mode: hold **BOOTSEL** while connecting or powering it. It appears on your computer as a USB drive called `RPI-RP2`.
+2. Put the Pico into bootloader mode: depress the **tuning knob** while connecting or powering it. It appears on your computer as a USB drive called `RPI-RP2`.
 3. Drag the `.uf2` onto that drive. The Pico reboots into the new firmware.
 
 Full details are on [Installation & Flashing](Installation-and-Flashing).
