@@ -35,6 +35,7 @@ YouTube: [https://www.youtube.com/@radioelectronicshub](https://www.youtube.com/
 | Connect SDR Oxide, JTDX or other software over the network (TCI) | [TCI & SDR Apps](TCI-and-SDR-Apps) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
 | Calibrate the PA Amplifier | [PA Hardware Calibration](PA-hardware-Calibration) |
+| Set the PA bias after replacing the final transistors | [PA Bias Adjustment](PA-Bias-Adjustment) |
 | V1 Tombstone and Shield Mod | [V1 Tombstone and Shield Mod](Tombstone-and-Shield-Mod) |
 | Look up a term | [Glossary](Glossary) |
 

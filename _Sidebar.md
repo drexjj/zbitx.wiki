@@ -27,6 +27,7 @@
 
 **Miscellaneous**
 - [PA Hardware Calibration](PA-hardware-Calibration)
+- [PA Bias Adjustment](PA-Bias-Adjustment)
 - [V1 Tombstone and Shield Mod](Tombstone-and-Shield-Mod)
 
 **Reference**

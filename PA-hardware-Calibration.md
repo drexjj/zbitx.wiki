@@ -4,6 +4,9 @@
 
 Each zBitx leaves the factory with calibrated PA (power amplifier) values. They are stored in a file that the zBitx application reads when it starts. You may need to recalibrate if that file is corrupted or deleted, or if you want to fine-tune output power.
 
+> [!IMPORTANT]
+> **Replaced the PA (final) transistors?** Set the **[PA bias](PA-Bias-Adjustment)** first, then calibrate. Calibrating with the bias wrong gives the wrong scale values and can overheat the new transistors.
+
 As on the sBitx, the values are stored in **`hw_settings.ini`** in the **`/home/pi/sbitx/data`** folder. Each band has a frequency range and a **scale** factor. The scale factor sets the gain of the mixer input to the RF amplifier chain. In other words, it controls how much of the audio signal is passed on to the amplifier, and so how much power the radio puts out.
 
 Example entry for 80 m:

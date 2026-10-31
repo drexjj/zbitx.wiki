@@ -12,6 +12,8 @@ Plain‑language definitions of terms used throughout this manual and on the rad
 
 **BFO (Beat Frequency Oscillator)** — An oscillator used to produce the audio tone from a received signal; the BFO offset control fine‑tunes audio pitch.
 
+**Bias (PA bias)** — The small idle current set through the PA transistors so they amplify cleanly. Adjusted with the PA_BIAS1 trimmer; see [PA Bias Adjustment](PA-Bias-Adjustment).
+
 **Bug** — A semi‑automatic Morse key that makes dits automatically but dahs manually. The zBitx can emulate one (CW_INPUT → BUG).
 
 **Break‑in / QSK** — CW operating where the radio drops to receive between elements/characters so you can hear the other station almost instantly. Controlled by CW_DELAY.

@@ -123,6 +123,12 @@ See [VNC & Remote Desktop](VNC-and-Remote-Desktop).
 
 ---
 
+## Low or distorted output after replacing the PA transistors
+
+New final transistors need their **bias set** before anything else, then a **power recalibration**. See [PA Bias Adjustment](PA-Bias-Adjustment), then [PA Hardware Calibration](PA-hardware-Calibration).
+
+---
+
 ## High SWR when transmitting
 
 - **Keep SWR under about 2:1.** A high reading means the antenna isn't a good match on this frequency.
